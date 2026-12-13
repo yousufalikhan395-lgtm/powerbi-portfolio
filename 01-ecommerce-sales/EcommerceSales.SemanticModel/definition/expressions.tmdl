@@ -1,8 +1,0 @@
-expression DataFolder = "C:/Users/Admin/Documents/Default Project/power-bi-portfolio/01-ecommerce-sales/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
-	lineageTag: 3c0580d2-906e-406f-9498-1e3393d08965
-	queryGroup: Parameters
-
-	annotation PBI_NavigationStepName = Navigation
-
-	annotation PBI_ResultType = Text
-
