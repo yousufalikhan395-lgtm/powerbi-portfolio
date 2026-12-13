@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "BankingLoans"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "18be324b-acdd-4a3f-849c-c0bdb1418558"
+  }
+}

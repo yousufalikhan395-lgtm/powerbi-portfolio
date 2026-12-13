@@ -1,0 +1,86 @@
+table dim_borrower
+	lineageTag: ea1a885c-d5f4-4aa1-91b8-537a40507f4a
+
+	column CustomerID
+		dataType: string
+		isHidden
+		lineageTag: 5e95ed2f-7cff-4e9e-b6e5-d4e2930f9b49
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column CustomerName
+		dataType: string
+		lineageTag: ef78d142-2301-4c16-acbf-0ca3dfab5fb8
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+	column Age
+		dataType: int64
+		lineageTag: 6ee74328-e701-4373-b985-c0f4c5783a6a
+		summarizeBy: sum
+		sourceColumn: Age
+
+	column Gender
+		dataType: string
+		lineageTag: 91f6f8b6-6d02-4b55-b4dd-e44cd6f9388f
+		summarizeBy: none
+		sourceColumn: Gender
+
+	column Occupation
+		dataType: string
+		lineageTag: beb3d863-4023-4687-929f-f9d4d9fbc4c5
+		summarizeBy: none
+		sourceColumn: Occupation
+
+	column Education
+		dataType: string
+		lineageTag: 3b4e10c8-3bdf-4ade-8ead-7b0142dc804d
+		summarizeBy: none
+		sourceColumn: Education
+
+	column Region
+		dataType: string
+		lineageTag: 7ca7f413-8f89-4385-a83f-d2ce8d72ba06
+		summarizeBy: none
+		sourceColumn: Region
+
+	column CreditScore
+		dataType: int64
+		lineageTag: a7746987-522f-4d57-8632-ee8f81385a49
+		summarizeBy: sum
+		sourceColumn: CreditScore
+
+	column CreditBand
+		dataType: string
+		lineageTag: 070dfb1c-0ad0-47fc-82f1-dcedf3cffcf3
+		summarizeBy: none
+		sourceColumn: CreditBand
+
+	column CustomerSince
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7b0fdc88-cee1-49e4-b9c8-8cc647b6fe4f
+		summarizeBy: none
+		sourceColumn: CustomerSince
+
+		variation Variation
+			isDefault
+			relationship: 880e2567-2765-4711-8f31-555bb88d873b
+			defaultHierarchy: LocalDateTable_7cb09845-5099-4909-9b54-7df438b7a352.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_borrower = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(#"DataFolder" & "dim_borrower.csv"), [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CustomerID", type text}, {"CustomerName", type text}, {"Age", Int64.Type}, {"Gender", type text}, {"Occupation", type text}, {"Education", type text}, {"Region", type text}, {"CreditScore", Int64.Type}, {"CreditBand", type text}, {"CustomerSince", type date}})
+				in
+					#"Changed Type"
+
+		annotation PBI_NavigationStepName = Navigation
+
+		annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Banking Loans Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cde18a43-4bdc-42e2-a7b2-f9c8577722b3"
+  }
+}

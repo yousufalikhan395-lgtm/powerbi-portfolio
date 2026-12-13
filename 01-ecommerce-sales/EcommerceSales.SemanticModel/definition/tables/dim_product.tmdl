@@ -1,0 +1,60 @@
+table dim_product
+	lineageTag: 158a5595-6cd0-49dd-a1d0-92c8372dbc30
+
+	column ProductID
+		dataType: string
+		isHidden
+		lineageTag: 21e407e8-d94c-410d-b48d-c077019bc3c3
+		summarizeBy: none
+		sourceColumn: ProductID
+
+	column ProductName
+		dataType: string
+		lineageTag: 5b749b33-0391-4842-a244-49f8e37a04be
+		summarizeBy: none
+		sourceColumn: ProductName
+
+	column Category
+		dataType: string
+		lineageTag: 8b7fb728-4645-4d63-89da-574316709f59
+		summarizeBy: none
+		sourceColumn: Category
+
+	column SubCategory
+		dataType: string
+		lineageTag: 51422ed0-d867-4e8b-bd52-8376b1138b8f
+		summarizeBy: none
+		sourceColumn: SubCategory
+
+	column Brand
+		dataType: string
+		lineageTag: 386eb305-217b-450c-aae3-cfcfbfead28c
+		summarizeBy: none
+		sourceColumn: Brand
+
+	column UnitCost
+		dataType: double
+		lineageTag: 8258bd51-2f57-4619-9e32-fd95f98f5dcc
+		summarizeBy: sum
+		sourceColumn: UnitCost
+
+	column ListPrice
+		dataType: double
+		lineageTag: aad8272b-d20c-4e44-af08-938891aec62a
+		summarizeBy: sum
+		sourceColumn: ListPrice
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(#"DataFolder" & "dim_product.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"ProductID", type text}, {"ProductName", type text}, {"Category", type text}, {"SubCategory", type text}, {"Brand", type text}, {"UnitCost", type number}, {"ListPrice", type number}})
+				in
+					#"Changed Type"
+
+		annotation PBI_NavigationStepName = Navigation
+
+		annotation PBI_ResultType = Table
+

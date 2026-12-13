@@ -1,0 +1,21 @@
+relationship 04885ca4-f795-4fb5-a4d2-4e61935a281f
+	fromColumn: fact_loans.CustomerID
+	toColumn: dim_borrower.CustomerID
+
+relationship bf9978ce-5968-4903-a71b-c4e973a9f313
+	fromColumn: fact_loans.BranchID
+	toColumn: dim_branch.BranchID
+
+relationship 859724f1-7cd9-4f67-b62f-6a5444b284c0
+	fromColumn: fact_loans.IssueDate
+	toColumn: dim_date.Date
+
+relationship 08d23e16-134d-4d17-97a6-c72fd4fe0111
+	fromColumn: fact_loans.LoanType
+	toColumn: dim_loan_product.LoanType
+
+relationship 880e2567-2765-4711-8f31-555bb88d873b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_borrower.CustomerSince
+	toColumn: LocalDateTable_7cb09845-5099-4909-9b54-7df438b7a352.Date
+

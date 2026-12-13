@@ -1,0 +1,601 @@
+CustomerID,CustomerName,Gender,Age,Segment,Country,Region,City,AcquisitionChannel,CustomerSince
+CUST-0001,Aarav Iyer,Male,45,Consumer,United Arab Emirates,Middle East,Dubai,Email Campaign,2022-12-19
+CUST-0002,Daniel Iyer,Male,45,Home Office,India,APAC,Mumbai,Organic,2022-06-09
+CUST-0003,Olivia Rao,Female,37,Reseller,Canada,North America,Vancouver,Organic,2024-04-21
+CUST-0004,Olivia Clark,Male,40,Corporate,Germany,Europe,Berlin,Organic,2022-11-17
+CUST-0005,Isabella Sharma,Male,23,Reseller,United States,North America,Los Angeles,Referral,2022-10-12
+CUST-0006,Ananya Patel,Male,18,Home Office,Brazil,Latin America,São Paulo,Paid Ads,2024-08-22
+CUST-0007,Zoya Kumar,Female,39,Home Office,United Arab Emirates,Middle East,Dubai,Paid Ads,2023-05-22
+CUST-0008,Olivia Gupta,Female,41,Consumer,United Arab Emirates,Middle East,Dubai,Organic,2023-09-14
+CUST-0009,Oliver Wilson,Female,52,Corporate,United States,North America,Los Angeles,Email Campaign,2022-09-03
+CUST-0010,Lucas Nair,Female,56,Consumer,India,APAC,Bengaluru,Social Media,2022-10-05
+CUST-0011,Priya Das,Female,56,Corporate,India,APAC,Bengaluru,Referral,2023-12-30
+CUST-0012,Sofia Rao,Female,26,Corporate,Australia,APAC,Melbourne,Referral,2023-03-27
+CUST-0013,Ethan Iyer,Male,33,Reseller,Germany,Europe,Berlin,Organic,2022-05-28
+CUST-0014,Noah Anderson,Female,43,Reseller,Canada,North America,Vancouver,Email Campaign,2024-04-15
+CUST-0015,Daniel Mehta,Male,68,Consumer,India,APAC,Mumbai,Social Media,2023-02-07
+CUST-0016,Sofia White,Male,55,Corporate,United States,North America,Los Angeles,Referral,2023-10-31
+CUST-0017,Noah Taylor,Male,51,Corporate,United Kingdom,Europe,Manchester,Paid Ads,2022-12-08
+CUST-0018,Isabella Iyer,Female,33,Consumer,United States,North America,New York,Email Campaign,2023-07-15
+CUST-0019,Sara Singh,Male,27,Consumer,Canada,North America,Vancouver,Email Campaign,2024-02-15
+CUST-0020,Leah Patel,Male,47,Consumer,Germany,Europe,Berlin,Social Media,2024-06-04
+CUST-0021,Ethan Sharma,Male,24,Home Office,United Arab Emirates,Middle East,Abu Dhabi,Organic,2022-07-27
+CUST-0022,Aarav Brown,Male,35,Consumer,India,APAC,Hyderabad,Email Campaign,2023-11-04
+CUST-0023,Meera Menon,Male,36,Reseller,Brazil,Latin America,São Paulo,Email Campaign,2024-07-03
+CUST-0024,Tara Martin,Male,57,Consumer,Australia,APAC,Melbourne,Social Media,2023-10-05
+CUST-0025,Tara Johnson,Male,33,Reseller,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2022-05-24
+CUST-0026,Leah Menon,Female,18,Consumer,United States,North America,Los Angeles,Paid Ads,2022-07-09
+CUST-0027,Liam Gupta,Male,44,Home Office,India,APAC,Delhi,Organic,2022-07-22
+CUST-0028,Adam Gupta,Male,29,Consumer,United States,North America,Houston,Email Campaign,2022-04-17
+CUST-0029,Leah Young,Male,38,Corporate,United States,North America,Los Angeles,Social Media,2024-01-24
+CUST-0030,Rohan Patel,Male,36,Home Office,Germany,Europe,Berlin,Paid Ads,2024-08-23
+CUST-0031,Ethan Brown,Female,34,Reseller,United Arab Emirates,Middle East,Dubai,Referral,2023-06-01
+CUST-0032,Rohan Harris,Male,47,Home Office,Brazil,Latin America,São Paulo,Organic,2023-08-22
+CUST-0033,Isabella Johnson,Female,19,Consumer,India,APAC,Delhi,Organic,2024-02-13
+CUST-0034,Aisha Singh,Female,31,Consumer,India,APAC,Mumbai,Paid Ads,2023-02-20
+CUST-0035,Aarav Brown,Female,46,Consumer,India,APAC,Mumbai,Social Media,2023-04-18
+CUST-0036,Rahul Smith,Female,30,Consumer,United States,North America,Houston,Paid Ads,2023-08-13
+CUST-0037,Kabir Brown,Female,18,Corporate,United States,North America,New York,Organic,2022-11-01
+CUST-0038,Sofia Nair,Female,46,Corporate,India,APAC,Bengaluru,Paid Ads,2022-03-03
+CUST-0039,Ananya Johnson,Male,51,Home Office,United States,North America,Chicago,Paid Ads,2023-07-22
+CUST-0040,Liam Khan,Male,37,Home Office,Germany,Europe,Munich,Social Media,2024-04-02
+CUST-0041,Sara Walker,Female,18,Corporate,India,APAC,Hyderabad,Social Media,2022-03-15
+CUST-0042,Emma Taylor,Male,46,Home Office,Canada,North America,Toronto,Email Campaign,2022-08-05
+CUST-0043,Ethan Reddy,Female,18,Consumer,Germany,Europe,Berlin,Email Campaign,2022-09-20
+CUST-0044,Priya Patel,Male,41,Consumer,India,APAC,Mumbai,Paid Ads,2024-03-15
+CUST-0045,Ananya Reddy,Female,27,Corporate,Canada,North America,Vancouver,Email Campaign,2023-05-20
+CUST-0046,Ethan Wilson,Male,24,Home Office,Canada,North America,Vancouver,Social Media,2023-06-19
+CUST-0047,Zoya Kumar,Female,32,Consumer,India,APAC,Hyderabad,Organic,2023-10-08
+CUST-0048,Kabir Brown,Male,35,Consumer,United States,North America,Los Angeles,Paid Ads,2022-10-04
+CUST-0049,Adam Menon,Female,30,Corporate,Germany,Europe,Berlin,Referral,2023-12-15
+CUST-0050,Aarav Hall,Male,45,Consumer,United States,North America,Houston,Email Campaign,2022-01-31
+CUST-0051,Vikram Smith,Female,32,Consumer,United States,North America,Chicago,Paid Ads,2022-04-24
+CUST-0052,Daniel Garcia,Male,49,Home Office,United States,North America,Houston,Organic,2024-03-26
+CUST-0053,Maya Garcia,Male,41,Corporate,United Arab Emirates,Middle East,Dubai,Organic,2023-10-21
+CUST-0054,Isabella Kumar,Male,29,Consumer,Germany,Europe,Munich,Organic,2022-06-26
+CUST-0055,Kabir Garcia,Male,27,Home Office,Germany,Europe,Munich,Referral,2023-03-15
+CUST-0056,Emma Walker,Male,18,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2022-02-21
+CUST-0057,Chris Das,Female,41,Home Office,India,APAC,Mumbai,Social Media,2023-11-03
+CUST-0058,Sofia Rao,Female,33,Consumer,United Kingdom,Europe,Birmingham,Referral,2024-01-26
+CUST-0059,Vikram White,Female,18,Corporate,United States,North America,New York,Email Campaign,2022-10-06
+CUST-0060,Noah King,Female,31,Consumer,United States,North America,Los Angeles,Referral,2022-12-17
+CUST-0061,Isabella Patel,Male,27,Consumer,Germany,Europe,Berlin,Organic,2022-08-25
+CUST-0062,Arjun Nair,Male,56,Home Office,India,APAC,Bengaluru,Social Media,2023-01-25
+CUST-0063,Maya Taylor,Male,18,Consumer,United Kingdom,Europe,Birmingham,Email Campaign,2022-09-30
+CUST-0064,Rohan Young,Male,20,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Referral,2022-09-05
+CUST-0065,Liam Harris,Male,51,Consumer,Germany,Europe,Hamburg,Paid Ads,2023-03-07
+CUST-0066,Zoya Rao,Male,54,Corporate,United Kingdom,Europe,London,Paid Ads,2024-05-09
+CUST-0067,Zoya Johnson,Male,29,Home Office,United Kingdom,Europe,London,Email Campaign,2024-02-02
+CUST-0068,Adam King,Female,30,Reseller,India,APAC,Hyderabad,Organic,2022-10-25
+CUST-0069,Aisha Gupta,Male,45,Consumer,United States,North America,Los Angeles,Social Media,2024-07-31
+CUST-0070,Ananya Gupta,Male,18,Consumer,India,APAC,Mumbai,Organic,2022-07-30
+CUST-0071,Lucas King,Female,18,Consumer,United States,North America,Houston,Email Campaign,2024-06-29
+CUST-0072,Chris Anderson,Female,34,Corporate,India,APAC,Bengaluru,Organic,2022-11-06
+CUST-0073,Adam Anderson,Male,56,Reseller,Canada,North America,Toronto,Organic,2023-06-25
+CUST-0074,Tara Harris,Male,32,Corporate,United States,North America,Houston,Paid Ads,2022-07-23
+CUST-0075,Rohan Garcia,Male,39,Corporate,United States,North America,Chicago,Paid Ads,2024-02-02
+CUST-0076,Sara Taylor,Male,51,Consumer,United States,North America,Chicago,Social Media,2022-11-14
+CUST-0077,Arjun Johnson,Female,63,Reseller,United States,North America,Houston,Paid Ads,2024-05-22
+CUST-0078,Isha Garcia,Female,31,Consumer,Germany,Europe,Munich,Paid Ads,2022-03-24
+CUST-0079,Tara Walker,Male,37,Consumer,United Kingdom,Europe,Manchester,Social Media,2023-05-18
+CUST-0080,Aarav Harris,Male,59,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2022-06-08
+CUST-0081,Meera Reddy,Male,19,Consumer,Germany,Europe,Berlin,Email Campaign,2024-06-07
+CUST-0082,Vikram Nair,Male,50,Consumer,India,APAC,Mumbai,Social Media,2023-02-22
+CUST-0083,Isabella Nair,Female,25,Consumer,Canada,North America,Montreal,Social Media,2023-11-06
+CUST-0084,Adam Kumar,Male,39,Consumer,United States,North America,New York,Referral,2024-05-29
+CUST-0085,Olivia Hall,Female,35,Corporate,United States,North America,Chicago,Organic,2023-06-20
+CUST-0086,Adam Hall,Female,26,Consumer,United States,North America,Los Angeles,Referral,2022-02-27
+CUST-0087,Neha Anderson,Female,26,Consumer,United Arab Emirates,Middle East,Dubai,Email Campaign,2022-08-09
+CUST-0088,Tara Taylor,Female,41,Reseller,India,APAC,Bengaluru,Paid Ads,2022-08-01
+CUST-0089,Lucas Thomas,Male,49,Home Office,United States,North America,Houston,Organic,2024-07-03
+CUST-0090,Isha Harris,Female,36,Consumer,United Kingdom,Europe,Manchester,Paid Ads,2024-06-27
+CUST-0091,Olivia Thomas,Female,38,Consumer,United States,North America,New York,Paid Ads,2023-04-22
+CUST-0092,Lucas Martin,Male,44,Home Office,Germany,Europe,Berlin,Social Media,2024-06-09
+CUST-0093,Ethan Iyer,Male,26,Consumer,India,APAC,Mumbai,Email Campaign,2022-09-04
+CUST-0094,Olivia Taylor,Female,46,Consumer,India,APAC,Hyderabad,Social Media,2023-11-11
+CUST-0095,Isha Reddy,Female,47,Reseller,India,APAC,Delhi,Organic,2023-01-27
+CUST-0096,Liam Anderson,Female,69,Consumer,Germany,Europe,Munich,Paid Ads,2022-08-29
+CUST-0097,Ananya Smith,Male,33,Corporate,India,APAC,Mumbai,Referral,2022-09-08
+CUST-0098,Aisha Khan,Female,32,Corporate,United States,North America,Los Angeles,Paid Ads,2023-02-24
+CUST-0099,Ananya Clark,Female,47,Corporate,United States,North America,Houston,Social Media,2022-12-06
+CUST-0100,Isha Anderson,Female,47,Consumer,Brazil,Latin America,São Paulo,Referral,2022-07-31
+CUST-0101,Leah Brown,Male,31,Consumer,Australia,APAC,Melbourne,Paid Ads,2022-12-01
+CUST-0102,Tara Iyer,Female,33,Consumer,Germany,Europe,Berlin,Referral,2022-05-09
+CUST-0103,Daniel Das,Male,44,Consumer,United States,North America,New York,Paid Ads,2024-08-27
+CUST-0104,Ananya Wilson,Female,28,Home Office,Brazil,Latin America,Rio de Janeiro,Organic,2023-01-15
+CUST-0105,Ananya Rao,Male,33,Consumer,United Arab Emirates,Middle East,Dubai,Paid Ads,2022-04-18
+CUST-0106,Isha Hall,Female,39,Corporate,Germany,Europe,Munich,Social Media,2023-07-30
+CUST-0107,Emma Harris,Female,49,Home Office,India,APAC,Delhi,Organic,2024-06-02
+CUST-0108,Sofia Singh,Female,30,Home Office,United States,North America,New York,Email Campaign,2022-12-26
+CUST-0109,Isha Patel,Male,18,Consumer,United States,North America,Chicago,Social Media,2024-04-25
+CUST-0110,Sara Young,Male,18,Consumer,Australia,APAC,Brisbane,Organic,2023-09-03
+CUST-0111,Leah Anderson,Female,22,Reseller,India,APAC,Mumbai,Email Campaign,2024-01-10
+CUST-0112,Sofia Hall,Female,22,Corporate,United States,North America,Houston,Email Campaign,2022-10-24
+CUST-0113,Zoya Harris,Male,36,Home Office,India,APAC,Bengaluru,Organic,2022-02-06
+CUST-0114,Isha Sharma,Male,23,Reseller,United Kingdom,Europe,Birmingham,Organic,2022-12-12
+CUST-0115,Oliver Patel,Female,29,Home Office,United States,North America,New York,Paid Ads,2024-07-13
+CUST-0116,Chris Singh,Female,28,Consumer,Canada,North America,Montreal,Social Media,2024-03-01
+CUST-0117,Zoya Iyer,Male,32,Corporate,United Arab Emirates,Middle East,Dubai,Referral,2024-02-24
+CUST-0118,Liam Sharma,Male,53,Consumer,Germany,Europe,Hamburg,Social Media,2024-05-28
+CUST-0119,Ethan Das,Male,45,Corporate,India,APAC,Bengaluru,Referral,2023-01-09
+CUST-0120,Noah Walker,Male,38,Reseller,Germany,Europe,Munich,Organic,2022-11-19
+CUST-0121,Priya Gupta,Male,32,Consumer,United Kingdom,Europe,London,Referral,2024-07-14
+CUST-0122,Arjun Thomas,Female,32,Consumer,Germany,Europe,Munich,Email Campaign,2023-07-26
+CUST-0123,Isabella Sharma,Female,41,Consumer,United States,North America,New York,Social Media,2022-10-25
+CUST-0124,Meera Lewis,Female,45,Reseller,India,APAC,Bengaluru,Social Media,2022-10-06
+CUST-0125,Chris Taylor,Female,27,Consumer,United States,North America,Houston,Paid Ads,2024-05-27
+CUST-0126,Rahul Menon,Female,38,Consumer,India,APAC,Delhi,Email Campaign,2022-02-23
+CUST-0127,Isha Anderson,Female,18,Consumer,India,APAC,Mumbai,Organic,2022-03-03
+CUST-0128,Leah Iyer,Male,40,Consumer,United States,North America,New York,Paid Ads,2024-01-08
+CUST-0129,Maya Mehta,Female,47,Consumer,United States,North America,New York,Organic,2022-01-02
+CUST-0130,Vikram Khan,Female,34,Consumer,United Kingdom,Europe,London,Email Campaign,2022-06-21
+CUST-0131,Isabella Lewis,Male,59,Consumer,United States,North America,New York,Social Media,2024-09-17
+CUST-0132,Noah Gupta,Male,27,Consumer,Australia,APAC,Melbourne,Email Campaign,2023-03-02
+CUST-0133,Arjun Iyer,Male,40,Consumer,United Kingdom,Europe,London,Referral,2023-12-29
+CUST-0134,Priya Young,Male,37,Consumer,India,APAC,Hyderabad,Social Media,2023-05-03
+CUST-0135,Liam Young,Male,36,Consumer,United Kingdom,Europe,Birmingham,Social Media,2022-04-01
+CUST-0136,Tara Walker,Female,36,Corporate,United States,North America,Houston,Paid Ads,2022-07-04
+CUST-0137,Leah Johnson,Female,39,Consumer,Brazil,Latin America,Rio de Janeiro,Social Media,2024-02-01
+CUST-0138,Zoya Harris,Male,48,Consumer,India,APAC,Delhi,Referral,2022-04-05
+CUST-0139,Chris Menon,Female,54,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Email Campaign,2023-08-18
+CUST-0140,Meera Anderson,Female,37,Consumer,United States,North America,New York,Social Media,2022-12-15
+CUST-0141,Sofia Garcia,Female,47,Consumer,India,APAC,Delhi,Email Campaign,2023-01-06
+CUST-0142,Olivia Rao,Female,29,Consumer,India,APAC,Delhi,Email Campaign,2024-08-10
+CUST-0143,Ananya Gupta,Female,47,Home Office,Australia,APAC,Brisbane,Social Media,2023-08-29
+CUST-0144,Priya Iyer,Female,28,Consumer,United Kingdom,Europe,Manchester,Social Media,2023-09-08
+CUST-0145,Sara King,Male,51,Consumer,India,APAC,Hyderabad,Organic,2022-12-17
+CUST-0146,Neha Kumar,Male,64,Consumer,United States,North America,Houston,Paid Ads,2023-01-17
+CUST-0147,Zoya Nair,Female,36,Consumer,India,APAC,Delhi,Email Campaign,2023-11-17
+CUST-0148,Chris Anderson,Male,18,Consumer,United Kingdom,Europe,Birmingham,Organic,2022-02-08
+CUST-0149,Sofia Nair,Female,31,Home Office,India,APAC,Mumbai,Paid Ads,2022-08-26
+CUST-0150,Sofia Garcia,Male,52,Home Office,United States,North America,Houston,Referral,2023-08-24
+CUST-0151,Rahul Lewis,Male,44,Consumer,Canada,North America,Toronto,Paid Ads,2023-09-16
+CUST-0152,Arjun Walker,Female,40,Consumer,Australia,APAC,Brisbane,Email Campaign,2022-04-03
+CUST-0153,Liam Mehta,Male,50,Consumer,United States,North America,Los Angeles,Referral,2024-02-27
+CUST-0154,Neha Taylor,Male,43,Consumer,United Kingdom,Europe,Birmingham,Organic,2023-06-27
+CUST-0155,Neha Menon,Male,52,Corporate,United States,North America,New York,Paid Ads,2022-08-26
+CUST-0156,Maya Sharma,Male,49,Consumer,Germany,Europe,Munich,Referral,2024-01-22
+CUST-0157,Chris White,Male,56,Consumer,United States,North America,Houston,Email Campaign,2024-09-17
+CUST-0158,Ananya Thomas,Female,42,Reseller,Germany,Europe,Berlin,Email Campaign,2023-02-28
+CUST-0159,Isabella Singh,Male,48,Consumer,United Arab Emirates,Middle East,Dubai,Email Campaign,2022-10-11
+CUST-0160,Meera Khan,Male,34,Consumer,United Arab Emirates,Middle East,Dubai,Organic,2022-10-27
+CUST-0161,Oliver Singh,Male,30,Corporate,United States,North America,Los Angeles,Referral,2023-08-16
+CUST-0162,Sofia Anderson,Female,58,Consumer,Australia,APAC,Melbourne,Organic,2022-02-17
+CUST-0163,Tara Kumar,Male,40,Consumer,United States,North America,Chicago,Organic,2023-04-29
+CUST-0164,Noah Patel,Female,47,Consumer,United States,North America,Los Angeles,Referral,2022-01-25
+CUST-0165,Meera Thomas,Male,39,Reseller,United Kingdom,Europe,London,Social Media,2022-02-08
+CUST-0166,Chris White,Female,30,Consumer,India,APAC,Mumbai,Referral,2023-03-07
+CUST-0167,Zoya Brown,Male,38,Consumer,Canada,North America,Montreal,Email Campaign,2024-01-16
+CUST-0168,Isabella Khan,Male,55,Consumer,Canada,North America,Montreal,Organic,2024-06-02
+CUST-0169,Meera Johnson,Female,44,Consumer,India,APAC,Mumbai,Social Media,2022-03-29
+CUST-0170,Rohan Reddy,Male,18,Corporate,Brazil,Latin America,São Paulo,Email Campaign,2022-09-02
+CUST-0171,Emma Smith,Female,35,Consumer,United States,North America,New York,Social Media,2023-02-26
+CUST-0172,Ananya Young,Male,59,Corporate,United Kingdom,Europe,Birmingham,Social Media,2023-07-29
+CUST-0173,Emma Nair,Male,35,Corporate,United States,North America,Chicago,Social Media,2024-09-14
+CUST-0174,Arjun Rao,Female,18,Home Office,Australia,APAC,Brisbane,Email Campaign,2023-11-16
+CUST-0175,Kabir King,Female,60,Consumer,United States,North America,Los Angeles,Organic,2023-06-23
+CUST-0176,Priya Smith,Female,46,Home Office,United States,North America,Chicago,Email Campaign,2022-03-02
+CUST-0177,Meera Martin,Female,37,Corporate,India,APAC,Mumbai,Email Campaign,2022-03-22
+CUST-0178,Isha Menon,Male,33,Consumer,Brazil,Latin America,Rio de Janeiro,Email Campaign,2022-06-03
+CUST-0179,Rahul Martin,Male,50,Home Office,Australia,APAC,Melbourne,Social Media,2023-10-23
+CUST-0180,Ethan Nair,Female,31,Home Office,United Arab Emirates,Middle East,Dubai,Social Media,2022-11-28
+CUST-0181,Noah Nair,Male,51,Consumer,Australia,APAC,Brisbane,Paid Ads,2022-08-29
+CUST-0182,Ethan Patel,Female,44,Reseller,Australia,APAC,Melbourne,Paid Ads,2023-11-02
+CUST-0183,Arjun Iyer,Male,40,Consumer,United Kingdom,Europe,Manchester,Email Campaign,2024-03-26
+CUST-0184,Olivia King,Female,39,Corporate,India,APAC,Mumbai,Social Media,2023-03-16
+CUST-0185,Rohan Young,Male,35,Reseller,United Arab Emirates,Middle East,Dubai,Referral,2024-05-31
+CUST-0186,Sara Patel,Male,50,Consumer,Germany,Europe,Hamburg,Organic,2024-01-05
+CUST-0187,Arjun Clark,Female,27,Home Office,India,APAC,Delhi,Referral,2023-12-18
+CUST-0188,James Taylor,Male,18,Consumer,United States,North America,Los Angeles,Referral,2024-05-17
+CUST-0189,Ananya Hall,Male,45,Home Office,United Arab Emirates,Middle East,Abu Dhabi,Email Campaign,2022-07-03
+CUST-0190,Olivia Patel,Female,45,Corporate,United States,North America,Los Angeles,Organic,2024-01-29
+CUST-0191,Aisha Young,Female,43,Consumer,Australia,APAC,Melbourne,Social Media,2024-08-15
+CUST-0192,Daniel Walker,Male,42,Consumer,United States,North America,Chicago,Social Media,2024-09-19
+CUST-0193,Zoya Garcia,Female,34,Consumer,United States,North America,Chicago,Social Media,2023-08-02
+CUST-0194,Lucas Patel,Female,47,Consumer,Canada,North America,Vancouver,Organic,2024-01-25
+CUST-0195,Aarav Walker,Female,37,Consumer,United States,North America,New York,Social Media,2024-06-07
+CUST-0196,Chris Khan,Male,32,Consumer,United States,North America,Los Angeles,Paid Ads,2024-05-02
+CUST-0197,Neha Iyer,Female,34,Consumer,United Kingdom,Europe,Manchester,Referral,2024-06-16
+CUST-0198,Liam Hall,Female,62,Consumer,Canada,North America,Vancouver,Paid Ads,2024-04-12
+CUST-0199,Rahul Harris,Male,18,Corporate,United States,North America,New York,Social Media,2023-01-17
+CUST-0200,Neha Anderson,Male,43,Corporate,India,APAC,Mumbai,Referral,2024-01-01
+CUST-0201,Tara Thomas,Male,18,Corporate,United Arab Emirates,Middle East,Abu Dhabi,Organic,2023-02-15
+CUST-0202,Isha Patel,Female,36,Consumer,Brazil,Latin America,Rio de Janeiro,Referral,2024-03-12
+CUST-0203,Emma King,Male,32,Home Office,United Kingdom,Europe,Birmingham,Referral,2024-03-21
+CUST-0204,Lucas Taylor,Male,18,Corporate,United States,North America,Los Angeles,Organic,2024-07-23
+CUST-0205,Tara Johnson,Female,42,Consumer,United States,North America,Houston,Organic,2023-08-12
+CUST-0206,Ananya Mehta,Male,33,Consumer,United States,North America,Los Angeles,Email Campaign,2023-04-21
+CUST-0207,Emma Young,Male,18,Corporate,United States,North America,Chicago,Paid Ads,2022-06-15
+CUST-0208,Emma Smith,Female,48,Consumer,Germany,Europe,Berlin,Email Campaign,2023-10-01
+CUST-0209,Vikram Menon,Female,55,Consumer,United States,North America,Houston,Social Media,2023-07-21
+CUST-0210,Sofia Clark,Male,55,Reseller,United Kingdom,Europe,London,Paid Ads,2023-05-30
+CUST-0211,James Rao,Female,42,Consumer,Germany,Europe,Hamburg,Paid Ads,2023-11-08
+CUST-0212,Sofia King,Female,38,Consumer,United Kingdom,Europe,London,Referral,2024-05-01
+CUST-0213,Oliver Walker,Female,53,Reseller,United States,North America,Houston,Organic,2022-05-29
+CUST-0214,Ethan Young,Female,58,Corporate,Canada,North America,Vancouver,Social Media,2023-03-08
+CUST-0215,Oliver Garcia,Female,51,Consumer,Germany,Europe,Berlin,Paid Ads,2023-12-24
+CUST-0216,Zoya Lewis,Male,26,Home Office,United Arab Emirates,Middle East,Dubai,Organic,2024-03-30
+CUST-0217,Aisha Iyer,Female,40,Home Office,United States,North America,Chicago,Paid Ads,2024-02-18
+CUST-0218,Olivia Iyer,Female,43,Consumer,United States,North America,New York,Social Media,2024-03-10
+CUST-0219,Chris Menon,Male,18,Corporate,Australia,APAC,Sydney,Referral,2024-05-05
+CUST-0220,Arjun King,Female,43,Consumer,India,APAC,Bengaluru,Organic,2024-08-19
+CUST-0221,Isabella Clark,Male,65,Consumer,India,APAC,Delhi,Email Campaign,2023-09-01
+CUST-0222,Daniel Gupta,Female,45,Corporate,India,APAC,Mumbai,Email Campaign,2022-09-06
+CUST-0223,Isabella Thomas,Female,55,Consumer,Germany,Europe,Munich,Referral,2023-07-18
+CUST-0224,Leah Anderson,Female,40,Corporate,Brazil,Latin America,Rio de Janeiro,Email Campaign,2023-12-11
+CUST-0225,Lucas Reddy,Female,37,Home Office,United States,North America,Chicago,Social Media,2022-04-11
+CUST-0226,Emma Anderson,Female,42,Consumer,Australia,APAC,Brisbane,Email Campaign,2024-01-27
+CUST-0227,Sofia Smith,Male,28,Corporate,United States,North America,New York,Referral,2023-06-29
+CUST-0228,Neha Smith,Female,26,Consumer,United Kingdom,Europe,Manchester,Social Media,2024-07-25
+CUST-0229,Meera Lewis,Male,53,Home Office,Germany,Europe,Berlin,Organic,2022-07-31
+CUST-0230,Neha Thomas,Male,54,Consumer,United States,North America,Houston,Social Media,2024-06-25
+CUST-0231,Emma Hall,Female,26,Corporate,United States,North America,Chicago,Email Campaign,2023-03-25
+CUST-0232,Leah Kumar,Male,49,Corporate,India,APAC,Mumbai,Email Campaign,2023-07-28
+CUST-0233,Liam Patel,Female,36,Consumer,Brazil,Latin America,Rio de Janeiro,Social Media,2023-10-23
+CUST-0234,Aisha Khan,Female,42,Corporate,United Kingdom,Europe,London,Paid Ads,2023-08-03
+CUST-0235,Leah Brown,Female,43,Corporate,Australia,APAC,Sydney,Referral,2024-06-22
+CUST-0236,Lucas King,Male,49,Corporate,Canada,North America,Montreal,Organic,2022-06-17
+CUST-0237,Adam Brown,Male,38,Home Office,India,APAC,Bengaluru,Organic,2023-12-31
+CUST-0238,Olivia White,Female,54,Reseller,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2024-09-01
+CUST-0239,Sara Young,Male,41,Consumer,United States,North America,Chicago,Email Campaign,2022-08-09
+CUST-0240,Rahul King,Male,45,Consumer,United States,North America,Houston,Paid Ads,2022-09-13
+CUST-0241,Maya Wilson,Female,28,Consumer,Canada,North America,Vancouver,Social Media,2023-04-21
+CUST-0242,James Patel,Male,63,Home Office,United Arab Emirates,Middle East,Dubai,Paid Ads,2023-12-26
+CUST-0243,Ethan Khan,Male,43,Consumer,United States,North America,New York,Social Media,2024-08-16
+CUST-0244,Zoya Patel,Male,46,Consumer,United Kingdom,Europe,Birmingham,Organic,2024-03-06
+CUST-0245,Noah Johnson,Male,18,Consumer,United Kingdom,Europe,London,Social Media,2024-03-05
+CUST-0246,Noah Harris,Female,28,Home Office,Canada,North America,Vancouver,Social Media,2023-03-18
+CUST-0247,Ethan Hall,Female,52,Consumer,United Kingdom,Europe,London,Paid Ads,2023-10-08
+CUST-0248,Priya Iyer,Male,41,Corporate,India,APAC,Delhi,Paid Ads,2022-07-31
+CUST-0249,Sara Kumar,Female,18,Consumer,India,APAC,Bengaluru,Referral,2023-04-09
+CUST-0250,Tara Brown,Female,50,Reseller,India,APAC,Mumbai,Organic,2022-07-08
+CUST-0251,Ananya Rao,Male,31,Consumer,Germany,Europe,Munich,Organic,2022-01-28
+CUST-0252,Leah Kumar,Female,54,Consumer,Canada,North America,Montreal,Organic,2024-05-06
+CUST-0253,Sara Walker,Female,36,Home Office,India,APAC,Mumbai,Email Campaign,2024-03-15
+CUST-0254,Oliver Young,Male,40,Reseller,United States,North America,New York,Paid Ads,2023-05-26
+CUST-0255,Sofia Reddy,Female,52,Consumer,United States,North America,Los Angeles,Organic,2022-01-15
+CUST-0256,Sofia Smith,Female,27,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Email Campaign,2022-04-01
+CUST-0257,Rohan Brown,Male,26,Corporate,Canada,North America,Vancouver,Organic,2022-04-22
+CUST-0258,Kabir Thomas,Female,35,Home Office,United States,North America,Chicago,Paid Ads,2023-12-19
+CUST-0259,Oliver Young,Female,47,Consumer,United States,North America,New York,Organic,2022-07-23
+CUST-0260,Leah Anderson,Female,22,Consumer,United Kingdom,Europe,Birmingham,Referral,2022-09-08
+CUST-0261,Aisha Lewis,Male,18,Corporate,United States,North America,New York,Referral,2024-05-11
+CUST-0262,Sofia Iyer,Female,47,Corporate,Canada,North America,Montreal,Referral,2024-05-26
+CUST-0263,Kabir Johnson,Male,30,Home Office,India,APAC,Mumbai,Paid Ads,2024-02-03
+CUST-0264,Oliver Taylor,Female,33,Corporate,United States,North America,Houston,Paid Ads,2022-11-06
+CUST-0265,Emma Martin,Female,18,Consumer,Australia,APAC,Sydney,Email Campaign,2023-08-03
+CUST-0266,Emma Singh,Male,29,Reseller,United States,North America,New York,Email Campaign,2022-07-20
+CUST-0267,Noah Thomas,Male,37,Home Office,United States,North America,Los Angeles,Organic,2024-05-07
+CUST-0268,Adam Brown,Male,49,Home Office,United States,North America,New York,Referral,2022-03-26
+CUST-0269,Tara Clark,Female,28,Consumer,United States,North America,New York,Email Campaign,2024-01-15
+CUST-0270,Zoya Johnson,Male,57,Consumer,United States,North America,Chicago,Social Media,2023-05-27
+CUST-0271,Neha Young,Male,29,Corporate,United States,North America,Los Angeles,Referral,2024-01-28
+CUST-0272,Daniel Johnson,Female,29,Consumer,United States,North America,Los Angeles,Organic,2023-03-27
+CUST-0273,Adam Garcia,Female,56,Reseller,United States,North America,Houston,Organic,2022-06-08
+CUST-0274,Meera Gupta,Male,40,Consumer,United Kingdom,Europe,London,Organic,2024-01-22
+CUST-0275,Ananya White,Female,31,Corporate,Germany,Europe,Munich,Organic,2023-09-24
+CUST-0276,Aarav White,Male,36,Home Office,India,APAC,Mumbai,Email Campaign,2023-04-10
+CUST-0277,Chris Thomas,Male,54,Consumer,India,APAC,Delhi,Referral,2023-01-08
+CUST-0278,Lucas King,Female,55,Consumer,United Kingdom,Europe,London,Referral,2022-12-10
+CUST-0279,Liam Gupta,Female,28,Corporate,Canada,North America,Toronto,Paid Ads,2023-04-27
+CUST-0280,Ananya Gupta,Female,37,Corporate,Canada,North America,Toronto,Email Campaign,2022-09-19
+CUST-0281,Zoya Nair,Female,39,Consumer,United States,North America,Houston,Organic,2022-10-10
+CUST-0282,Isha Smith,Female,26,Corporate,United States,North America,New York,Email Campaign,2022-10-06
+CUST-0283,Daniel Harris,Male,37,Reseller,United States,North America,Houston,Organic,2022-01-13
+CUST-0284,Priya Brown,Female,38,Consumer,United States,North America,Houston,Organic,2024-07-16
+CUST-0285,Neha Martin,Male,51,Consumer,United Kingdom,Europe,Manchester,Organic,2022-08-25
+CUST-0286,Oliver Patel,Female,52,Consumer,India,APAC,Delhi,Referral,2022-06-15
+CUST-0287,Meera King,Female,34,Consumer,United States,North America,Houston,Paid Ads,2022-06-01
+CUST-0288,Aarav Gupta,Female,35,Consumer,India,APAC,Hyderabad,Social Media,2024-09-15
+CUST-0289,Rohan Menon,Male,45,Consumer,United Kingdom,Europe,London,Social Media,2023-04-22
+CUST-0290,Lucas Gupta,Female,30,Corporate,United States,North America,Houston,Referral,2022-11-23
+CUST-0291,Neha Patel,Female,45,Consumer,Canada,North America,Montreal,Paid Ads,2023-02-08
+CUST-0292,Adam Rao,Male,36,Reseller,United States,North America,New York,Organic,2022-03-30
+CUST-0293,Neha Martin,Male,26,Consumer,Australia,APAC,Sydney,Paid Ads,2022-11-10
+CUST-0294,Daniel Lewis,Female,26,Consumer,United States,North America,Chicago,Paid Ads,2022-09-06
+CUST-0295,Zoya Nair,Male,55,Home Office,Canada,North America,Toronto,Referral,2024-03-14
+CUST-0296,Isabella Martin,Female,36,Home Office,Australia,APAC,Melbourne,Referral,2022-02-28
+CUST-0297,Emma Walker,Female,57,Consumer,Brazil,Latin America,São Paulo,Organic,2023-03-02
+CUST-0298,Tara Kumar,Male,31,Consumer,Canada,North America,Montreal,Referral,2024-03-01
+CUST-0299,Aisha Reddy,Female,41,Consumer,United Arab Emirates,Middle East,Dubai,Organic,2024-04-13
+CUST-0300,Isabella Martin,Female,66,Consumer,Germany,Europe,Berlin,Referral,2023-05-28
+CUST-0301,Tara Singh,Male,25,Consumer,United Arab Emirates,Middle East,Dubai,Paid Ads,2022-08-11
+CUST-0302,Zoya Young,Female,18,Consumer,United States,North America,New York,Paid Ads,2022-12-03
+CUST-0303,Neha Anderson,Male,53,Consumer,United Kingdom,Europe,Manchester,Social Media,2022-08-11
+CUST-0304,Meera Nair,Male,28,Consumer,United Kingdom,Europe,London,Paid Ads,2023-10-25
+CUST-0305,Oliver Rao,Male,37,Reseller,Canada,North America,Montreal,Referral,2022-10-20
+CUST-0306,Olivia White,Male,30,Corporate,India,APAC,Bengaluru,Email Campaign,2023-09-23
+CUST-0307,Maya Das,Male,41,Consumer,India,APAC,Delhi,Email Campaign,2023-10-18
+CUST-0308,Rohan Thomas,Male,26,Consumer,Germany,Europe,Hamburg,Social Media,2024-07-28
+CUST-0309,Ananya Brown,Female,35,Consumer,United States,North America,Chicago,Social Media,2023-01-06
+CUST-0310,Meera Das,Female,43,Consumer,United States,North America,Chicago,Social Media,2024-08-19
+CUST-0311,Ethan Garcia,Male,25,Home Office,India,APAC,Mumbai,Referral,2023-02-05
+CUST-0312,Olivia Johnson,Male,29,Home Office,India,APAC,Bengaluru,Social Media,2023-11-12
+CUST-0313,Olivia Kumar,Female,33,Reseller,United States,North America,Chicago,Social Media,2023-10-24
+CUST-0314,Sofia Das,Male,20,Reseller,India,APAC,Hyderabad,Social Media,2024-03-28
+CUST-0315,Arjun Menon,Female,32,Reseller,India,APAC,Delhi,Paid Ads,2023-04-15
+CUST-0316,Neha Mehta,Male,39,Reseller,India,APAC,Bengaluru,Social Media,2024-03-03
+CUST-0317,James Garcia,Female,33,Consumer,India,APAC,Delhi,Referral,2022-12-22
+CUST-0318,Liam Young,Female,34,Consumer,Germany,Europe,Berlin,Social Media,2023-05-07
+CUST-0319,Adam Khan,Female,37,Consumer,United States,North America,New York,Email Campaign,2023-05-15
+CUST-0320,Lucas Johnson,Female,30,Corporate,Australia,APAC,Brisbane,Email Campaign,2023-12-06
+CUST-0321,Olivia Mehta,Female,46,Consumer,Australia,APAC,Brisbane,Social Media,2023-09-11
+CUST-0322,Aisha White,Female,55,Home Office,India,APAC,Delhi,Email Campaign,2022-03-20
+CUST-0323,Emma Menon,Female,32,Corporate,India,APAC,Bengaluru,Organic,2024-03-20
+CUST-0324,Neha Das,Female,43,Consumer,United Kingdom,Europe,London,Email Campaign,2024-01-29
+CUST-0325,Emma Clark,Female,35,Consumer,Canada,North America,Toronto,Paid Ads,2022-04-15
+CUST-0326,Leah Johnson,Female,42,Consumer,Germany,Europe,Munich,Social Media,2024-08-19
+CUST-0327,Daniel Reddy,Female,56,Consumer,Canada,North America,Vancouver,Paid Ads,2023-10-23
+CUST-0328,Tara Gupta,Female,44,Home Office,United Kingdom,Europe,Birmingham,Social Media,2022-03-26
+CUST-0329,Adam Khan,Female,18,Corporate,Germany,Europe,Hamburg,Paid Ads,2023-05-07
+CUST-0330,Olivia Mehta,Female,43,Corporate,United States,North America,Los Angeles,Referral,2024-04-16
+CUST-0331,Priya Taylor,Female,52,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Organic,2022-10-07
+CUST-0332,Olivia Garcia,Male,35,Consumer,United States,North America,Los Angeles,Email Campaign,2024-07-21
+CUST-0333,Neha Iyer,Male,49,Consumer,Germany,Europe,Hamburg,Email Campaign,2023-02-23
+CUST-0334,Adam Clark,Male,29,Home Office,Canada,North America,Toronto,Social Media,2022-08-15
+CUST-0335,Noah Smith,Male,20,Home Office,United States,North America,New York,Social Media,2022-12-23
+CUST-0336,Kabir Gupta,Male,39,Consumer,United Kingdom,Europe,London,Referral,2023-06-09
+CUST-0337,Priya Lewis,Female,18,Reseller,United States,North America,Houston,Organic,2023-11-20
+CUST-0338,Meera Das,Male,35,Consumer,United Arab Emirates,Middle East,Dubai,Referral,2024-07-16
+CUST-0339,Sofia Rao,Male,53,Home Office,United States,North America,Houston,Paid Ads,2022-07-14
+CUST-0340,Arjun Thomas,Male,18,Consumer,Australia,APAC,Brisbane,Referral,2024-08-18
+CUST-0341,Isabella Rao,Male,22,Consumer,United States,North America,New York,Paid Ads,2023-06-12
+CUST-0342,Lucas Wilson,Female,25,Home Office,Brazil,Latin America,Rio de Janeiro,Referral,2022-05-08
+CUST-0343,Ethan Reddy,Male,37,Consumer,Canada,North America,Toronto,Referral,2024-07-15
+CUST-0344,Emma Johnson,Male,33,Consumer,United Kingdom,Europe,London,Paid Ads,2022-12-16
+CUST-0345,Arjun Gupta,Female,54,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Referral,2023-09-13
+CUST-0346,Ethan Anderson,Male,49,Consumer,United Arab Emirates,Middle East,Dubai,Social Media,2023-11-30
+CUST-0347,Neha Wilson,Female,43,Corporate,Australia,APAC,Sydney,Paid Ads,2022-01-14
+CUST-0348,Zoya Das,Male,39,Home Office,United States,North America,New York,Social Media,2022-08-10
+CUST-0349,Emma Taylor,Male,42,Home Office,United Kingdom,Europe,Manchester,Email Campaign,2023-11-18
+CUST-0350,Emma Mehta,Female,27,Consumer,United States,North America,New York,Organic,2022-11-21
+CUST-0351,Ethan Garcia,Male,48,Consumer,United Kingdom,Europe,London,Email Campaign,2022-01-10
+CUST-0352,Aarav Thomas,Female,24,Consumer,United States,North America,Chicago,Email Campaign,2022-01-24
+CUST-0353,Neha Taylor,Male,48,Consumer,United Kingdom,Europe,Manchester,Social Media,2024-04-06
+CUST-0354,Leah Anderson,Male,52,Consumer,United Kingdom,Europe,Birmingham,Referral,2022-06-03
+CUST-0355,Zoya Wilson,Male,40,Reseller,India,APAC,Mumbai,Paid Ads,2022-04-11
+CUST-0356,James Das,Male,35,Home Office,United Kingdom,Europe,Manchester,Organic,2023-07-17
+CUST-0357,Maya Hall,Female,42,Home Office,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2022-04-29
+CUST-0358,Ethan Gupta,Female,18,Consumer,United Arab Emirates,Middle East,Dubai,Email Campaign,2023-10-16
+CUST-0359,Oliver Martin,Female,41,Consumer,India,APAC,Delhi,Paid Ads,2023-06-29
+CUST-0360,Aarav Menon,Female,36,Consumer,United Kingdom,Europe,Manchester,Referral,2023-10-11
+CUST-0361,Oliver King,Female,37,Consumer,Australia,APAC,Melbourne,Referral,2023-05-07
+CUST-0362,Rohan Kumar,Female,46,Consumer,United States,North America,New York,Referral,2024-02-18
+CUST-0363,Isabella Menon,Female,37,Consumer,United States,North America,Chicago,Paid Ads,2023-10-07
+CUST-0364,Adam Hall,Female,24,Consumer,United States,North America,New York,Paid Ads,2023-02-20
+CUST-0365,Ananya Lewis,Male,36,Reseller,Germany,Europe,Munich,Social Media,2022-01-16
+CUST-0366,Ethan Thomas,Female,38,Consumer,India,APAC,Hyderabad,Email Campaign,2022-10-01
+CUST-0367,Daniel Smith,Male,39,Reseller,United Arab Emirates,Middle East,Abu Dhabi,Email Campaign,2022-05-12
+CUST-0368,Neha Sharma,Female,39,Consumer,Germany,Europe,Hamburg,Social Media,2022-01-16
+CUST-0369,Meera Gupta,Female,50,Corporate,India,APAC,Delhi,Email Campaign,2022-10-01
+CUST-0370,Rohan Gupta,Male,24,Consumer,Australia,APAC,Brisbane,Social Media,2022-07-26
+CUST-0371,Rohan Nair,Female,40,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Paid Ads,2022-03-18
+CUST-0372,Isabella Harris,Female,53,Consumer,United States,North America,Houston,Organic,2022-11-09
+CUST-0373,Daniel Iyer,Male,18,Consumer,India,APAC,Bengaluru,Referral,2023-05-22
+CUST-0374,Sara Walker,Female,40,Reseller,India,APAC,Bengaluru,Referral,2022-06-28
+CUST-0375,Isha Garcia,Female,30,Consumer,United States,North America,Chicago,Email Campaign,2022-10-01
+CUST-0376,Neha Brown,Male,33,Corporate,United States,North America,Houston,Referral,2022-01-21
+CUST-0377,Emma Lewis,Female,27,Consumer,Australia,APAC,Brisbane,Organic,2022-02-20
+CUST-0378,Liam Walker,Male,35,Consumer,India,APAC,Delhi,Social Media,2022-06-07
+CUST-0379,Tara King,Female,60,Consumer,India,APAC,Mumbai,Referral,2023-03-29
+CUST-0380,Vikram Menon,Male,22,Consumer,United Arab Emirates,Middle East,Dubai,Social Media,2023-10-29
+CUST-0381,Sofia Menon,Male,23,Reseller,United Kingdom,Europe,London,Social Media,2024-02-28
+CUST-0382,Noah Taylor,Male,22,Home Office,Australia,APAC,Sydney,Email Campaign,2023-09-22
+CUST-0383,Sofia Nair,Male,58,Corporate,United Arab Emirates,Middle East,Dubai,Referral,2023-09-09
+CUST-0384,Daniel Mehta,Female,32,Consumer,India,APAC,Mumbai,Referral,2024-07-24
+CUST-0385,Adam Kumar,Male,37,Consumer,India,APAC,Hyderabad,Social Media,2022-09-13
+CUST-0386,Oliver Young,Female,33,Reseller,Brazil,Latin America,São Paulo,Paid Ads,2024-03-09
+CUST-0387,Kabir Reddy,Male,26,Consumer,Germany,Europe,Munich,Social Media,2024-07-25
+CUST-0388,Isha Iyer,Male,35,Consumer,Brazil,Latin America,São Paulo,Email Campaign,2023-07-22
+CUST-0389,Oliver Mehta,Female,67,Consumer,United States,North America,New York,Referral,2024-04-20
+CUST-0390,Arjun Johnson,Male,54,Home Office,Canada,North America,Montreal,Referral,2022-05-18
+CUST-0391,Arjun Johnson,Female,27,Corporate,Germany,Europe,Hamburg,Organic,2024-05-28
+CUST-0392,Daniel Patel,Male,45,Home Office,United States,North America,Houston,Email Campaign,2023-07-19
+CUST-0393,Oliver Young,Male,28,Home Office,United Kingdom,Europe,Birmingham,Paid Ads,2022-08-10
+CUST-0394,Daniel Nair,Female,18,Consumer,Germany,Europe,Munich,Email Campaign,2022-03-03
+CUST-0395,Maya Walker,Male,50,Reseller,United States,North America,Chicago,Social Media,2023-12-21
+CUST-0396,Aarav Singh,Male,51,Consumer,India,APAC,Mumbai,Email Campaign,2023-03-07
+CUST-0397,Vikram Johnson,Female,50,Corporate,Canada,North America,Montreal,Email Campaign,2022-11-07
+CUST-0398,Daniel Johnson,Male,32,Consumer,United States,North America,Chicago,Referral,2023-01-26
+CUST-0399,Arjun Rao,Female,35,Reseller,India,APAC,Delhi,Email Campaign,2024-09-18
+CUST-0400,Isha Wilson,Male,46,Consumer,India,APAC,Delhi,Referral,2023-03-04
+CUST-0401,Zoya Hall,Female,42,Consumer,India,APAC,Bengaluru,Email Campaign,2022-03-20
+CUST-0402,Tara Khan,Male,33,Consumer,Australia,APAC,Sydney,Organic,2022-10-07
+CUST-0403,Lucas Singh,Male,18,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Organic,2022-05-26
+CUST-0404,Isha Rao,Female,39,Consumer,United States,North America,Los Angeles,Social Media,2023-11-17
+CUST-0405,Kabir Wilson,Female,50,Corporate,Brazil,Latin America,São Paulo,Email Campaign,2024-03-11
+CUST-0406,Chris Mehta,Male,23,Consumer,Canada,North America,Toronto,Referral,2024-04-20
+CUST-0407,Ethan Young,Male,45,Reseller,United States,North America,Houston,Social Media,2023-09-25
+CUST-0408,James Wilson,Female,41,Consumer,Canada,North America,Toronto,Social Media,2024-02-08
+CUST-0409,Aarav Nair,Female,47,Corporate,United States,North America,Chicago,Referral,2023-02-22
+CUST-0410,Isha Nair,Female,48,Consumer,Brazil,Latin America,Rio de Janeiro,Email Campaign,2023-09-20
+CUST-0411,Vikram Wilson,Male,29,Corporate,Germany,Europe,Berlin,Email Campaign,2022-04-17
+CUST-0412,Tara Lewis,Female,18,Corporate,Germany,Europe,Hamburg,Organic,2023-06-23
+CUST-0413,Oliver Lewis,Male,31,Consumer,United States,North America,Los Angeles,Social Media,2023-07-12
+CUST-0414,Meera Anderson,Male,48,Reseller,Australia,APAC,Brisbane,Paid Ads,2022-02-01
+CUST-0415,Daniel Walker,Male,31,Consumer,United States,North America,New York,Referral,2023-07-03
+CUST-0416,Leah Brown,Female,29,Consumer,United States,North America,New York,Social Media,2023-12-24
+CUST-0417,Vikram Sharma,Female,18,Corporate,United States,North America,Houston,Email Campaign,2023-01-03
+CUST-0418,Meera Harris,Male,59,Home Office,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2023-06-29
+CUST-0419,Ethan King,Male,47,Consumer,United States,North America,Houston,Referral,2022-10-14
+CUST-0420,Rahul Patel,Female,47,Consumer,Australia,APAC,Brisbane,Organic,2022-09-28
+CUST-0421,Arjun Brown,Female,49,Home Office,Germany,Europe,Munich,Email Campaign,2022-05-10
+CUST-0422,Rahul White,Female,44,Corporate,United States,North America,New York,Organic,2022-11-24
+CUST-0423,Neha Rao,Female,35,Reseller,United States,North America,Los Angeles,Paid Ads,2024-03-14
+CUST-0424,Tara Smith,Female,36,Consumer,United States,North America,Chicago,Email Campaign,2024-07-24
+CUST-0425,Noah Anderson,Male,32,Corporate,United Kingdom,Europe,Manchester,Email Campaign,2023-09-28
+CUST-0426,Ethan Das,Female,69,Consumer,Canada,North America,Vancouver,Social Media,2023-09-17
+CUST-0427,Noah Anderson,Male,44,Reseller,United States,North America,New York,Social Media,2023-09-06
+CUST-0428,Priya Johnson,Female,32,Consumer,Canada,North America,Vancouver,Organic,2023-04-21
+CUST-0429,Emma Johnson,Female,43,Corporate,United States,North America,New York,Email Campaign,2023-02-28
+CUST-0430,James Nair,Male,25,Consumer,Canada,North America,Toronto,Organic,2023-09-13
+CUST-0431,Isabella Gupta,Female,56,Corporate,Australia,APAC,Sydney,Organic,2024-02-24
+CUST-0432,Daniel Walker,Male,30,Corporate,United Arab Emirates,Middle East,Abu Dhabi,Social Media,2023-02-18
+CUST-0433,Ananya Martin,Female,44,Consumer,Germany,Europe,Munich,Organic,2023-07-20
+CUST-0434,Daniel Singh,Male,50,Reseller,Canada,North America,Toronto,Organic,2023-04-16
+CUST-0435,Noah King,Male,42,Consumer,United States,North America,Chicago,Referral,2022-10-13
+CUST-0436,Noah Nair,Male,39,Corporate,United States,North America,New York,Referral,2022-10-18
+CUST-0437,Sara Nair,Female,38,Consumer,United States,North America,New York,Paid Ads,2022-03-20
+CUST-0438,Priya Hall,Female,37,Consumer,United Kingdom,Europe,London,Referral,2023-03-16
+CUST-0439,Liam Wilson,Female,31,Consumer,United Arab Emirates,Middle East,Dubai,Referral,2023-12-14
+CUST-0440,Isha Clark,Male,32,Consumer,Germany,Europe,Hamburg,Paid Ads,2023-11-17
+CUST-0441,Liam Das,Female,55,Consumer,Canada,North America,Toronto,Referral,2024-09-12
+CUST-0442,Isha Smith,Female,36,Corporate,United States,North America,Los Angeles,Social Media,2022-02-09
+CUST-0443,Kabir Gupta,Female,28,Corporate,United Arab Emirates,Middle East,Dubai,Email Campaign,2024-01-31
+CUST-0444,Sofia Brown,Female,31,Corporate,United States,North America,Los Angeles,Organic,2024-03-06
+CUST-0445,Emma Johnson,Female,51,Consumer,United States,North America,Chicago,Paid Ads,2023-03-13
+CUST-0446,Kabir Thomas,Female,46,Consumer,Germany,Europe,Berlin,Paid Ads,2022-10-10
+CUST-0447,Priya Mehta,Female,44,Consumer,Brazil,Latin America,Rio de Janeiro,Paid Ads,2022-12-24
+CUST-0448,Emma Lewis,Male,34,Home Office,United Kingdom,Europe,Birmingham,Email Campaign,2023-11-14
+CUST-0449,Arjun Hall,Female,44,Home Office,United States,North America,Houston,Referral,2024-05-12
+CUST-0450,James Rao,Female,30,Consumer,United Kingdom,Europe,Manchester,Social Media,2023-10-05
+CUST-0451,Sara Wilson,Male,34,Corporate,United States,North America,Chicago,Social Media,2023-05-30
+CUST-0452,Oliver Mehta,Male,49,Consumer,Australia,APAC,Brisbane,Email Campaign,2023-10-15
+CUST-0453,Sofia Wilson,Female,48,Consumer,Germany,Europe,Hamburg,Social Media,2022-03-12
+CUST-0454,Lucas Khan,Male,26,Consumer,United States,North America,Los Angeles,Paid Ads,2023-09-01
+CUST-0455,Aarav Young,Male,27,Consumer,United States,North America,New York,Organic,2022-02-12
+CUST-0456,Ananya Nair,Male,39,Corporate,United States,North America,New York,Paid Ads,2024-08-17
+CUST-0457,Zoya Brown,Male,58,Reseller,Brazil,Latin America,Rio de Janeiro,Referral,2024-06-08
+CUST-0458,Kabir Walker,Male,18,Consumer,India,APAC,Bengaluru,Social Media,2023-05-24
+CUST-0459,Oliver Anderson,Female,41,Consumer,United Arab Emirates,Middle East,Dubai,Social Media,2023-01-10
+CUST-0460,Priya Patel,Female,21,Corporate,Germany,Europe,Munich,Social Media,2024-01-03
+CUST-0461,Liam Khan,Male,30,Reseller,United Kingdom,Europe,London,Email Campaign,2023-09-30
+CUST-0462,Tara Martin,Male,33,Corporate,United States,North America,Houston,Email Campaign,2023-12-07
+CUST-0463,Isabella Lewis,Female,32,Consumer,Australia,APAC,Melbourne,Organic,2023-05-31
+CUST-0464,Noah Brown,Female,31,Corporate,India,APAC,Hyderabad,Organic,2022-08-25
+CUST-0465,Olivia Hall,Male,38,Consumer,United Kingdom,Europe,London,Paid Ads,2022-03-15
+CUST-0466,Oliver Walker,Female,31,Reseller,Germany,Europe,Munich,Email Campaign,2022-10-11
+CUST-0467,Priya Walker,Male,20,Consumer,Germany,Europe,Berlin,Social Media,2023-06-13
+CUST-0468,Liam Brown,Male,47,Corporate,Australia,APAC,Brisbane,Email Campaign,2023-03-01
+CUST-0469,Ananya Patel,Male,47,Consumer,United States,North America,Chicago,Referral,2023-05-22
+CUST-0470,Leah Menon,Male,48,Consumer,United Kingdom,Europe,Manchester,Social Media,2022-10-05
+CUST-0471,James Taylor,Male,19,Home Office,India,APAC,Delhi,Paid Ads,2024-07-26
+CUST-0472,Liam Kumar,Male,41,Corporate,India,APAC,Delhi,Paid Ads,2023-01-02
+CUST-0473,James Das,Male,46,Consumer,United States,North America,Houston,Organic,2024-04-26
+CUST-0474,Oliver Garcia,Male,25,Reseller,United States,North America,Los Angeles,Social Media,2023-01-26
+CUST-0475,Sofia Lewis,Male,38,Home Office,United States,North America,Chicago,Paid Ads,2023-03-20
+CUST-0476,Noah Young,Female,36,Consumer,India,APAC,Mumbai,Paid Ads,2023-08-27
+CUST-0477,Sofia Clark,Male,60,Consumer,India,APAC,Delhi,Organic,2022-09-21
+CUST-0478,Isha Thomas,Female,61,Consumer,United Kingdom,Europe,Birmingham,Referral,2022-08-08
+CUST-0479,Maya Menon,Male,18,Corporate,Germany,Europe,Berlin,Email Campaign,2023-01-15
+CUST-0480,Emma White,Male,67,Consumer,India,APAC,Mumbai,Social Media,2024-03-15
+CUST-0481,Isha Das,Female,27,Consumer,India,APAC,Hyderabad,Social Media,2022-05-25
+CUST-0482,Maya Rao,Female,49,Reseller,United States,North America,Los Angeles,Email Campaign,2023-03-14
+CUST-0483,Noah Das,Female,49,Reseller,United Kingdom,Europe,London,Social Media,2023-11-04
+CUST-0484,Oliver Mehta,Male,26,Home Office,India,APAC,Bengaluru,Referral,2023-12-08
+CUST-0485,Kabir Garcia,Female,43,Reseller,United States,North America,New York,Social Media,2023-03-11
+CUST-0486,Isha Wilson,Female,36,Corporate,India,APAC,Mumbai,Social Media,2022-03-23
+CUST-0487,Aisha White,Male,44,Home Office,India,APAC,Mumbai,Social Media,2022-01-16
+CUST-0488,Vikram White,Male,40,Home Office,United States,North America,New York,Referral,2023-04-15
+CUST-0489,Ananya Harris,Female,52,Consumer,United Kingdom,Europe,London,Referral,2024-03-21
+CUST-0490,Leah Anderson,Female,38,Consumer,United Kingdom,Europe,Birmingham,Social Media,2022-01-29
+CUST-0491,Adam Lewis,Male,35,Consumer,Germany,Europe,Berlin,Organic,2024-06-06
+CUST-0492,Chris Hall,Male,51,Corporate,Germany,Europe,Berlin,Email Campaign,2023-11-07
+CUST-0493,Tara Wilson,Male,44,Consumer,Germany,Europe,Berlin,Email Campaign,2022-01-09
+CUST-0494,Tara Das,Female,46,Consumer,India,APAC,Delhi,Organic,2022-12-10
+CUST-0495,Lucas Singh,Female,30,Corporate,United Arab Emirates,Middle East,Abu Dhabi,Paid Ads,2022-08-09
+CUST-0496,Priya White,Female,25,Consumer,United Kingdom,Europe,Manchester,Email Campaign,2024-08-07
+CUST-0497,Tara Johnson,Male,31,Consumer,India,APAC,Mumbai,Paid Ads,2023-07-09
+CUST-0498,Ethan Lewis,Female,30,Home Office,Germany,Europe,Berlin,Email Campaign,2022-11-21
+CUST-0499,Isabella Young,Female,47,Home Office,India,APAC,Delhi,Referral,2022-10-06
+CUST-0500,Aarav Clark,Male,49,Consumer,United Kingdom,Europe,London,Email Campaign,2023-07-18
+CUST-0501,Adam Hall,Male,36,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Organic,2022-01-06
+CUST-0502,Noah King,Male,55,Consumer,Australia,APAC,Brisbane,Social Media,2022-09-15
+CUST-0503,Olivia Reddy,Female,54,Home Office,Australia,APAC,Melbourne,Social Media,2022-06-15
+CUST-0504,Ethan Martin,Male,40,Home Office,United Kingdom,Europe,Birmingham,Email Campaign,2023-09-13
+CUST-0505,Sara Gupta,Female,28,Consumer,United Kingdom,Europe,London,Paid Ads,2023-11-01
+CUST-0506,Liam King,Female,56,Home Office,United Arab Emirates,Middle East,Dubai,Paid Ads,2023-04-13
+CUST-0507,Arjun Smith,Male,37,Consumer,India,APAC,Hyderabad,Organic,2022-05-21
+CUST-0508,Meera Nair,Female,39,Consumer,Canada,North America,Montreal,Referral,2023-01-06
+CUST-0509,Oliver Menon,Male,33,Reseller,India,APAC,Delhi,Email Campaign,2024-04-22
+CUST-0510,Liam Mehta,Male,27,Consumer,United States,North America,Chicago,Organic,2022-07-23
+CUST-0511,Ananya Lewis,Male,20,Consumer,United States,North America,New York,Paid Ads,2022-06-13
+CUST-0512,Oliver Anderson,Female,45,Consumer,Canada,North America,Vancouver,Paid Ads,2022-04-22
+CUST-0513,Oliver King,Female,28,Corporate,United States,North America,Chicago,Email Campaign,2024-03-27
+CUST-0514,Rohan Menon,Female,74,Reseller,United States,North America,Chicago,Social Media,2022-04-30
+CUST-0515,Tara Taylor,Female,24,Reseller,India,APAC,Bengaluru,Paid Ads,2023-08-05
+CUST-0516,Priya Lewis,Female,22,Consumer,United States,North America,Chicago,Paid Ads,2024-09-26
+CUST-0517,Arjun Reddy,Female,44,Consumer,India,APAC,Bengaluru,Social Media,2023-10-04
+CUST-0518,Priya Kumar,Male,56,Home Office,United Arab Emirates,Middle East,Abu Dhabi,Paid Ads,2023-02-17
+CUST-0519,Lucas Martin,Male,38,Consumer,United States,North America,New York,Organic,2022-07-26
+CUST-0520,Chris Rao,Male,44,Home Office,Canada,North America,Vancouver,Email Campaign,2022-01-02
+CUST-0521,Chris Sharma,Female,18,Corporate,Canada,North America,Vancouver,Social Media,2022-06-05
+CUST-0522,Isabella Brown,Female,29,Consumer,India,APAC,Bengaluru,Paid Ads,2024-08-10
+CUST-0523,Zoya Clark,Female,25,Home Office,United States,North America,New York,Referral,2022-05-24
+CUST-0524,Aisha Iyer,Female,18,Consumer,United Kingdom,Europe,London,Referral,2022-01-20
+CUST-0525,Oliver Gupta,Female,39,Consumer,United States,North America,Houston,Organic,2024-03-27
+CUST-0526,Rohan Patel,Male,18,Corporate,India,APAC,Mumbai,Organic,2023-02-23
+CUST-0527,Isabella Reddy,Female,22,Consumer,Brazil,Latin America,Rio de Janeiro,Organic,2022-12-23
+CUST-0528,Adam Walker,Female,31,Corporate,Brazil,Latin America,Rio de Janeiro,Referral,2023-12-19
+CUST-0529,Daniel Sharma,Male,28,Corporate,United Arab Emirates,Middle East,Dubai,Referral,2023-06-08
+CUST-0530,Leah Anderson,Male,42,Reseller,India,APAC,Mumbai,Referral,2024-07-03
+CUST-0531,Kabir Young,Male,41,Reseller,Germany,Europe,Berlin,Referral,2023-04-13
+CUST-0532,Rahul Patel,Female,48,Consumer,Germany,Europe,Berlin,Social Media,2023-12-14
+CUST-0533,Ethan Das,Male,47,Consumer,India,APAC,Mumbai,Social Media,2024-05-28
+CUST-0534,James Wilson,Female,51,Corporate,Germany,Europe,Berlin,Referral,2023-04-09
+CUST-0535,Ananya Walker,Female,37,Reseller,United States,North America,New York,Paid Ads,2022-10-12
+CUST-0536,Arjun Das,Male,41,Consumer,United States,North America,New York,Email Campaign,2024-09-01
+CUST-0537,Daniel Menon,Male,44,Consumer,United Kingdom,Europe,Birmingham,Email Campaign,2022-08-15
+CUST-0538,Lucas Brown,Female,39,Consumer,United States,North America,Chicago,Email Campaign,2022-02-09
+CUST-0539,James White,Male,33,Consumer,United States,North America,New York,Email Campaign,2023-08-02
+CUST-0540,Kabir Lewis,Female,34,Corporate,Canada,North America,Vancouver,Paid Ads,2024-09-13
+CUST-0541,Tara Wilson,Female,28,Consumer,Brazil,Latin America,São Paulo,Organic,2022-03-28
+CUST-0542,Tara Brown,Female,43,Home Office,United Kingdom,Europe,Manchester,Social Media,2024-04-29
+CUST-0543,Kabir Sharma,Male,36,Home Office,Canada,North America,Toronto,Referral,2024-04-10
+CUST-0544,Ethan Young,Female,30,Home Office,Brazil,Latin America,São Paulo,Referral,2024-07-17
+CUST-0545,Isabella Clark,Male,30,Consumer,United States,North America,New York,Paid Ads,2023-02-26
+CUST-0546,Sofia Martin,Female,23,Consumer,India,APAC,Delhi,Paid Ads,2022-09-12
+CUST-0547,Olivia Das,Male,49,Corporate,India,APAC,Delhi,Social Media,2023-05-28
+CUST-0548,Zoya White,Male,38,Home Office,United States,North America,Los Angeles,Email Campaign,2022-05-23
+CUST-0549,Sofia Gupta,Female,27,Consumer,United Arab Emirates,Middle East,Abu Dhabi,Organic,2024-04-22
+CUST-0550,Sofia Thomas,Female,47,Home Office,India,APAC,Bengaluru,Paid Ads,2023-10-26
+CUST-0551,Maya Martin,Female,31,Consumer,India,APAC,Bengaluru,Paid Ads,2023-04-29
+CUST-0552,Aisha Brown,Male,21,Home Office,United States,North America,Chicago,Email Campaign,2023-05-31
+CUST-0553,Aarav Menon,Female,50,Consumer,United States,North America,Chicago,Social Media,2023-12-14
+CUST-0554,Leah Rao,Male,31,Consumer,Australia,APAC,Melbourne,Organic,2023-06-08
+CUST-0555,Maya Reddy,Female,33,Consumer,United States,North America,New York,Paid Ads,2024-04-19
+CUST-0556,Isha Harris,Male,38,Consumer,United States,North America,Los Angeles,Organic,2024-07-13
+CUST-0557,Sofia Khan,Male,51,Consumer,United States,North America,New York,Social Media,2024-08-07
+CUST-0558,Priya King,Male,38,Consumer,India,APAC,Hyderabad,Email Campaign,2023-09-13
+CUST-0559,Emma Hall,Male,23,Consumer,United Kingdom,Europe,Manchester,Social Media,2024-01-13
+CUST-0560,Vikram Hall,Female,44,Home Office,India,APAC,Hyderabad,Email Campaign,2022-11-08
+CUST-0561,Adam Taylor,Male,32,Consumer,United States,North America,Houston,Referral,2022-02-08
+CUST-0562,Adam Johnson,Female,60,Corporate,United States,North America,Los Angeles,Email Campaign,2023-02-05
+CUST-0563,Lucas Brown,Female,37,Home Office,Canada,North America,Montreal,Paid Ads,2024-05-21
+CUST-0564,Sofia Smith,Male,18,Consumer,Germany,Europe,Munich,Email Campaign,2022-05-14
+CUST-0565,Emma Garcia,Male,42,Consumer,Germany,Europe,Berlin,Paid Ads,2023-06-30
+CUST-0566,Olivia Smith,Male,61,Home Office,Germany,Europe,Berlin,Social Media,2022-07-12
+CUST-0567,Maya King,Female,56,Home Office,United Arab Emirates,Middle East,Dubai,Referral,2023-03-06
+CUST-0568,Liam Smith,Female,59,Consumer,United States,North America,Houston,Paid Ads,2022-05-24
+CUST-0569,Aarav Garcia,Female,25,Home Office,India,APAC,Delhi,Paid Ads,2024-01-05
+CUST-0570,Ananya Rao,Male,48,Consumer,United Kingdom,Europe,London,Organic,2024-03-21
+CUST-0571,Daniel Harris,Female,29,Consumer,India,APAC,Delhi,Organic,2024-01-29
+CUST-0572,Liam Lewis,Female,40,Corporate,Canada,North America,Toronto,Social Media,2023-12-06
+CUST-0573,Maya Kumar,Female,22,Consumer,India,APAC,Hyderabad,Email Campaign,2022-08-24
+CUST-0574,Kabir Menon,Female,30,Home Office,United Arab Emirates,Middle East,Abu Dhabi,Paid Ads,2023-06-15
+CUST-0575,Aisha Martin,Female,29,Consumer,Canada,North America,Toronto,Social Media,2022-04-15
+CUST-0576,Isabella White,Female,48,Home Office,United Kingdom,Europe,Birmingham,Email Campaign,2023-01-10
+CUST-0577,Chris Clark,Male,47,Consumer,Australia,APAC,Melbourne,Referral,2023-05-21
+CUST-0578,Kabir Thomas,Male,41,Consumer,United Kingdom,Europe,London,Organic,2023-10-31
+CUST-0579,Neha Reddy,Female,21,Consumer,Canada,North America,Montreal,Social Media,2022-04-07
+CUST-0580,Emma Gupta,Male,34,Consumer,India,APAC,Mumbai,Organic,2024-03-23
+CUST-0581,Liam Johnson,Male,29,Home Office,India,APAC,Mumbai,Paid Ads,2023-04-04
+CUST-0582,Kabir Lewis,Female,48,Consumer,United Kingdom,Europe,London,Paid Ads,2024-05-31
+CUST-0583,Tara Wilson,Female,52,Consumer,United States,North America,Los Angeles,Referral,2023-06-12
+CUST-0584,Kabir Khan,Female,50,Consumer,India,APAC,Bengaluru,Organic,2023-07-02
+CUST-0585,Daniel Wilson,Female,28,Consumer,Australia,APAC,Sydney,Paid Ads,2023-11-24
+CUST-0586,Tara Walker,Male,18,Home Office,Germany,Europe,Berlin,Paid Ads,2024-03-30
+CUST-0587,Vikram Taylor,Male,18,Consumer,United States,North America,New York,Paid Ads,2022-06-07
+CUST-0588,Chris Singh,Female,55,Reseller,India,APAC,Hyderabad,Referral,2023-05-27
+CUST-0589,Sara Walker,Male,33,Consumer,United States,North America,Houston,Paid Ads,2022-01-30
+CUST-0590,Rahul Smith,Female,28,Corporate,United States,North America,Houston,Paid Ads,2023-04-20
+CUST-0591,Rahul Das,Male,57,Consumer,Australia,APAC,Melbourne,Social Media,2024-03-24
+CUST-0592,Arjun Taylor,Male,53,Consumer,India,APAC,Bengaluru,Referral,2024-05-15
+CUST-0593,Daniel Brown,Female,38,Home Office,India,APAC,Hyderabad,Organic,2022-10-11
+CUST-0594,Isabella Singh,Female,34,Reseller,United Kingdom,Europe,Manchester,Email Campaign,2023-01-22
+CUST-0595,Sara Hall,Male,36,Home Office,United States,North America,Los Angeles,Email Campaign,2023-07-06
+CUST-0596,Sofia Mehta,Male,40,Consumer,United States,North America,Los Angeles,Referral,2023-01-31
+CUST-0597,Isha Harris,Female,57,Consumer,Germany,Europe,Munich,Social Media,2022-06-28
+CUST-0598,Priya Mehta,Female,43,Corporate,Germany,Europe,Berlin,Referral,2022-11-01
+CUST-0599,Ethan Iyer,Female,46,Consumer,Brazil,Latin America,São Paulo,Social Media,2023-02-09
+CUST-0600,Lucas Kumar,Male,52,Corporate,Germany,Europe,Hamburg,Paid Ads,2023-06-03

@@ -1,0 +1,77 @@
+table dim_date
+	lineageTag: 302fdabf-6154-4ae5-afb9-6dce1930b656
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: Long Date
+		lineageTag: 1c0adc35-d2cc-42e8-a626-190745e09aa3
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		lineageTag: c41e3d7f-c1e4-4806-94b4-96166f7054e9
+		summarizeBy: sum
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		lineageTag: 6ee31c80-77f6-4db9-8005-543ce8a7e32a
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column YearQuarter
+		dataType: string
+		lineageTag: 0c6f7e25-815b-4d64-9678-03a7f626bd1d
+		summarizeBy: none
+		sourceColumn: YearQuarter
+
+	column MonthNum
+		dataType: int64
+		lineageTag: f1c158b5-3587-4fc2-ab81-52988e11b39d
+		summarizeBy: sum
+		sourceColumn: MonthNum
+
+	column MonthName
+		dataType: string
+		lineageTag: 8b719168-0fbc-4fa5-93d8-2256490b23f5
+		summarizeBy: none
+		sourceColumn: MonthName
+
+	column YearMonth
+		dataType: string
+		lineageTag: ec11571f-dd69-4dd5-ad6a-c6510ad7b29c
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column DayOfWeek
+		dataType: string
+		lineageTag: 39f8fd36-78da-4ada-be88-7377a77df002
+		summarizeBy: none
+		sourceColumn: DayOfWeek
+
+	column IsWeekend
+		dataType: boolean
+		lineageTag: 32e03852-7128-42cc-a34b-0823e6d82891
+		summarizeBy: none
+		sourceColumn: IsWeekend
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(#"DataFolder" & "dim_date.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text}, {"YearQuarter", type text}, {"MonthNum", Int64.Type}, {"MonthName", type text}, {"YearMonth", type text}, {"DayOfWeek", type text}, {"IsWeekend", type text}}),
+					#"IsWeekend Fixed" = Table.TransformColumns(#"Changed Type", {{"IsWeekend", each Text.Lower(Text.From(_)) = "true", type logical}})
+				in
+					#"IsWeekend Fixed"
+
+		annotation PBI_NavigationStepName = Navigation
+
+		annotation PBI_ResultType = Table
+

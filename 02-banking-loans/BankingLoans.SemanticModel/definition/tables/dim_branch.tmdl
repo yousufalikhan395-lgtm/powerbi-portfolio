@@ -1,0 +1,54 @@
+table dim_branch
+	lineageTag: 2eb0d3bc-aa14-40df-a186-62e9ebc3a5a2
+
+	column BranchID
+		dataType: string
+		isHidden
+		lineageTag: 89ab725b-67f6-4e04-9852-4624c867a83b
+		summarizeBy: none
+		sourceColumn: BranchID
+
+	column BranchName
+		dataType: string
+		lineageTag: c5adc1e0-ff51-40bc-bda9-8cf2f48ab42d
+		summarizeBy: none
+		sourceColumn: BranchName
+
+	column Region
+		dataType: string
+		lineageTag: d93c6318-d160-4f69-8ca1-734d07d3d0f6
+		summarizeBy: none
+		sourceColumn: Region
+
+	column City
+		dataType: string
+		lineageTag: 59267293-0961-4330-b35d-8f55c53862aa
+		summarizeBy: none
+		sourceColumn: City
+
+	column BranchManager
+		dataType: string
+		lineageTag: ea020ef3-98c8-494f-ad5c-52a07edc7c01
+		summarizeBy: none
+		sourceColumn: BranchManager
+
+	column BranchOpened
+		dataType: int64
+		lineageTag: 84998505-e811-474e-af8b-a61d2e06b5b1
+		summarizeBy: sum
+		sourceColumn: BranchOpened
+
+	partition dim_branch = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(#"DataFolder" & "dim_branch.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"BranchID", type text}, {"BranchName", type text}, {"Region", type text}, {"City", type text}, {"BranchManager", type text}, {"BranchOpened", Int64.Type}})
+				in
+					#"Changed Type"
+
+		annotation PBI_NavigationStepName = Navigation
+
+		annotation PBI_ResultType = Table
+

@@ -1,0 +1,41 @@
+table dim_loan_product
+	lineageTag: fc8b2524-d758-4bde-abcd-8af25aad7398
+
+	column LoanType
+		dataType: string
+		lineageTag: 385711b9-1f2b-42c8-a348-f290d096f309
+		summarizeBy: none
+		sourceColumn: LoanType
+
+	column TypicalTenureMonths
+		dataType: string
+		lineageTag: 9e7312ee-20fa-4c90-a093-9185993372ec
+		summarizeBy: none
+		sourceColumn: TypicalTenureMonths
+
+	column BaseInterestRatePct
+		dataType: double
+		lineageTag: ebb902f8-309b-473f-bab6-ed9fe615ba75
+		summarizeBy: sum
+		sourceColumn: BaseInterestRatePct
+
+	column PrincipalRange
+		dataType: string
+		lineageTag: a5d5a56a-c1aa-4a35-91a1-0215d1f08995
+		summarizeBy: none
+		sourceColumn: PrincipalRange
+
+	partition dim_loan_product = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(#"DataFolder" & "dim_loan_product.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"LoanType", type text}, {"TypicalTenureMonths", type text}, {"BaseInterestRatePct", type number}, {"PrincipalRange", type text}})
+				in
+					#"Changed Type"
+
+		annotation PBI_NavigationStepName = Navigation
+
+		annotation PBI_ResultType = Table
+

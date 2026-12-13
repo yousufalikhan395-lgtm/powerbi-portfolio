@@ -1,0 +1,224 @@
+table fact_sales
+	lineageTag: c84fb949-404b-4e51-bf66-87ead70f9d76
+
+	measure 'Total Sales' = SUM ( fact_sales[NetSales] )
+		formatString: $#,##0
+		lineageTag: 6c33c3b5-04b3-4df5-889d-36cb69e4a2e5
+
+	measure 'Total Profit' = SUM ( fact_sales[Profit] )
+		formatString: $#,##0
+		lineageTag: b96df065-48ae-4c88-8a11-8507a0036d95
+
+	measure 'Profit Margin %' = DIVIDE ( [Total Profit], [Total Sales] )
+		formatString: 0.0%
+		lineageTag: 929499f6-3733-4825-b533-034fcd090fe4
+
+	measure 'Total Orders' = COUNTROWS ( fact_sales )
+		formatString: #,##0
+		lineageTag: e501eac4-fa6f-4be6-9cda-5f69ddb16055
+
+	measure 'Total Units Sold' = SUM ( fact_sales[Quantity] )
+		formatString: #,##0
+		lineageTag: e6637ca2-958b-49e3-98c4-c4c4f14c272d
+
+	measure 'Avg Order Value' = DIVIDE ( [Total Sales], [Total Orders], 0 )
+		formatString: $#,##0
+		lineageTag: c5359eb3-0f01-40b7-ae5d-8cdcc74e85ad
+
+	measure 'Avg Discount %' = AVERAGE ( fact_sales[DiscountPct] )
+		formatString: 0.0%
+		lineageTag: a001c0c9-66eb-4d6c-b1b6-db61f2d5aa6a
+
+	measure 'Return Rate %' = DIVIDE ( COUNTROWS ( FILTER ( fact_sales, fact_sales[IsReturn] = "Yes" ) ), [Total Orders] )
+		formatString: 0.0%
+		lineageTag: c03c21aa-573c-40be-8720-9c8215e6611f
+
+	measure 'Returned Orders' = COUNTROWS ( FILTER ( fact_sales, fact_sales[IsReturn] = "Yes" ) )
+		lineageTag: f2a0c43f-2d04-4dc4-a148-364932120c91
+
+	measure 'Sales LY' = CALCULATE ( [Total Sales], DATEADD ( dim_date[Date], -1, YEAR ) )
+		lineageTag: 69d8e925-ced2-4ab1-8f03-cd5fc5a282bc
+
+	measure 'YoY Growth %' = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
+		formatString: 0.0%
+		lineageTag: 06255157-3145-43f1-b329-4e01444a566e
+
+	measure 'Profit YoY Growth %' = VAR ProfitLY = CALCULATE ( [Total Profit], DATEADD ( dim_date[Date], -1, YEAR ) ) RETURN DIVIDE ( [Total Profit] - ProfitLY, ProfitLY )
+		lineageTag: 92212720-8101-40bf-a9d3-0ea0fad43f09
+
+	measure 'Sales MTD' = TOTALMTD ( [Total Sales], dim_date[Date] )
+		lineageTag: 2503ec67-c002-4d91-bbd4-fd233aad31b3
+
+	measure 'Sales YTD' = TOTALYTD ( [Total Sales], dim_date[Date] )
+		lineageTag: 0a82ec71-209f-494a-84ae-2b0c19ce39b8
+
+	measure 'Cumulative Sales' = CALCULATE ( [Total Sales], DATESYTD ( dim_date[Date] ) )
+		lineageTag: c1fb091b-f462-48b2-ac7e-7c54b0a5649c
+
+	measure 'Sales Rolling 12M' = VAR MaxD = MAX ( dim_date[Date] ) RETURN CALCULATE ( [Total Sales], DATESINPERIOD ( dim_date[Date], MaxD, -12, MONTH ) )
+		lineageTag: 7b0de945-5ef8-4006-80c7-707b0e13cfe7
+
+	measure 'Orders YoY Growth %' = VAR OrdersLY = CALCULATE ( [Total Orders], DATEADD ( dim_date[Date], -1, YEAR ) ) RETURN DIVIDE ( [Total Orders] - OrdersLY, OrdersLY )
+		lineageTag: 51bce5c1-1582-4912-97c2-8081e17fa6fb
+
+	measure 'Category Sales % of Total' = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( dim_product[Category] ) ) )
+		formatString: 0.0%
+		lineageTag: ab232836-3b5e-44e5-a5d4-13b917b17c9a
+
+	measure 'Region Sales % of Total' = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( fact_sales[Region] ) ) )
+		lineageTag: 998bc2db-d4a7-4ab5-8430-31fad8ac4ae6
+
+	measure 'Channel Sales % of Total' = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( fact_sales[Channel] ) ) )
+		lineageTag: f3236e78-5542-452e-a7df-fa169ac35596
+
+	measure 'Customer LTV' = [Total Sales]
+		formatString: $#,##0
+		lineageTag: c38b4f55-dc6e-4640-8dc7-7bdc819a508e
+
+	measure 'Customer Orders' = COUNTROWS ( fact_sales )
+		lineageTag: f5b04e48-e977-491f-8db9-6b21d95d4998
+
+	measure 'Active Customers' = DISTINCTCOUNT ( fact_sales[CustomerID] )
+		lineageTag: 9f0aeb00-f197-47e9-8d9b-aca9b5cbc874
+
+	measure 'Avg Sales per Customer' = DIVIDE ( [Total Sales], [Active Customers], 0 )
+		lineageTag: 4e566af4-2bc0-4028-af86-540569398532
+
+	measure 'Customer Tier' = SWITCH ( TRUE (), [Customer LTV] >= 31564, "Champions (Top 10%)", [Customer LTV] >= 25729, "Loyal (Top 30%)", [Customer LTV] >= 18216, "Regular", "At Risk" )
+		lineageTag: 75f8407c-ce4c-485d-a139-21f6f7bea507
+
+	measure 'Product Margin %' = DIVIDE ( [Total Profit], [Total Sales] )
+		lineageTag: 96027a7e-8968-44c1-afa6-c6e026668953
+
+	measure 'Discounted Sales %' = VAR DiscountedSales = CALCULATE ( [Total Sales], FILTER ( fact_sales, fact_sales[DiscountPct] > 0.15 ) ) RETURN DIVIDE ( DiscountedSales, [Total Sales] )
+		formatString: 0.0%
+		lineageTag: f9f8180b-d481-4ce4-9234-e1a4baa7a412
+
+	measure 'Sales Rank by Category' = RANKX ( ALL ( dim_product[Category] ), [Total Sales], , DESC, Dense )
+		lineageTag: 92b06157-0b24-4d88-89ab-3c1b2b97841a
+
+	measure 'Top 10 Customers Sales' = VAR TopCustomers = TOPN ( 10, SUMMARIZE ( dim_customer, dim_customer[CustomerName], dim_customer[CustomerID], "CustSales", [Total Sales] ), [Total Sales], DESC ) RETURN CALCULATE ( [Total Sales], TREATAS ( SELECTCOLUMNS ( TopCustomers, "CustID", [CustomerID] ), fact_sales[CustomerID] ) )
+		lineageTag: 8647e626-d5ee-4828-b9e1-f719446d831a
+
+	column OrderID
+		dataType: string
+		isHidden
+		lineageTag: c7c71b91-d31c-4c2b-8565-54c2b376de0c
+		summarizeBy: none
+		sourceColumn: OrderID
+
+	column OrderDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4fb7bdf8-ba8a-48eb-96d4-a55fbb3a01f4
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CustomerID
+		dataType: string
+		isHidden
+		lineageTag: d5b8cb0d-de81-4f29-b007-ad83450eccf1
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column ProductID
+		dataType: string
+		isHidden
+		lineageTag: 051190a8-299d-4f89-ad55-5032f396919f
+		summarizeBy: none
+		sourceColumn: ProductID
+
+	column Region
+		dataType: string
+		lineageTag: 5cfb4160-a73b-44cf-8138-9123b14da62a
+		summarizeBy: none
+		sourceColumn: Region
+
+	column Channel
+		dataType: string
+		lineageTag: 94142bf8-df3d-4092-a2c6-c6f4a237f471
+		summarizeBy: none
+		sourceColumn: Channel
+
+	column Quantity
+		dataType: int64
+		lineageTag: d34a101d-061d-4962-8ae0-1ab47b8d6195
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+	column ListPrice
+		dataType: double
+		lineageTag: a2773318-5840-4307-86d4-5e9254d4c54e
+		summarizeBy: sum
+		sourceColumn: ListPrice
+
+	column DiscountPct
+		dataType: double
+		lineageTag: 3ad8778a-dde8-4534-8fd8-814bfaf97afe
+		summarizeBy: sum
+		sourceColumn: DiscountPct
+
+	column UnitPrice
+		dataType: double
+		lineageTag: c79de9a8-903c-4a0a-98c1-00789e35be8c
+		summarizeBy: sum
+		sourceColumn: UnitPrice
+
+	column UnitCost
+		dataType: double
+		lineageTag: 3accd2ba-0f4b-4426-8143-de326baa3d1d
+		summarizeBy: sum
+		sourceColumn: UnitCost
+
+	column NetSales
+		dataType: double
+		lineageTag: 88ec0c9e-2d92-4112-89b6-3331d8d9ede8
+		summarizeBy: sum
+		sourceColumn: NetSales
+
+	column CostAmount
+		dataType: double
+		lineageTag: 4cda1752-0fc4-4362-9100-967262248132
+		summarizeBy: sum
+		sourceColumn: CostAmount
+
+	column Profit
+		dataType: double
+		lineageTag: 12ea5893-be19-4ca5-b8db-5e4f74882f66
+		summarizeBy: sum
+		sourceColumn: Profit
+
+	column TaxAmount
+		dataType: double
+		lineageTag: 29da6667-c5b1-4b84-b15e-12305ed1e039
+		summarizeBy: sum
+		sourceColumn: TaxAmount
+
+	column PaymentMethod
+		dataType: string
+		lineageTag: d695c8c6-f9d8-45df-a8a1-70bcbf842eb3
+		summarizeBy: none
+		sourceColumn: PaymentMethod
+
+	column IsReturn
+		dataType: string
+		lineageTag: b860a3ae-f41f-4b52-8c66-afeb818704c2
+		summarizeBy: none
+		sourceColumn: IsReturn
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(#"DataFolder" & "fact_sales.csv"), [Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"OrderID", type text}, {"OrderDate", type date}, {"CustomerID", type text}, {"ProductID", type text}, {"Region", type text}, {"Channel", type text}, {"Quantity", Int64.Type}, {"ListPrice", type number}, {"DiscountPct", type number}, {"UnitPrice", type number}, {"UnitCost", type number}, {"NetSales", type number}, {"CostAmount", type number}, {"Profit", type number}, {"TaxAmount", type number}, {"PaymentMethod", type text}, {"IsReturn", type text}})
+				in
+					#"Changed Type"
+
+		annotation PBI_NavigationStepName = Navigation
+
+		annotation PBI_ResultType = Table
+

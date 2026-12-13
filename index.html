@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Power BI Portfolio — Data Analytics</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Segoe UI", Arial, sans-serif; background: #f4f6f9; color: #1f3864; }
+  header { background: #1f3864; color: #fff; padding: 44px 24px; text-align: center; }
+  header h1 { font-size: 34px; margin-bottom: 8px; }
+  header p { color: #b9c6de; font-size: 16px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+  .project { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.08); padding: 24px; margin-bottom: 36px; }
+  .project h2 { font-size: 24px; margin-bottom: 4px; }
+  .project .tag { color: #0e7c7b; font-weight: 600; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+  .project p.lede { color: #555; margin: 10px 0 18px; line-height: 1.55; }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  .stat { background: #eef3f8; border-radius: 8px; padding: 10px 16px; }
+  .stat b { display: block; font-size: 18px; }
+  .stat span { font-size: 12px; color: #667; }
+  .shots { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .shots img { width: 100%; border: 1px solid #e2e6ec; border-radius: 8px; }
+  ul.skills { margin: 14px 0 0 18px; color: #444; line-height: 1.7; }
+  footer { text-align: center; color: #888; font-size: 13px; padding: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Power BI Portfolio</h1>
+  <p>Business-intelligence dashboards · Star-schema modelling · DAX analytics · Executive reporting</p>
+</header>
+<div class="wrap">
+
+  <section class="project">
+    <div class="tag">Project 01 · Retail / E-commerce</div>
+    <h2>Global E-commerce Sales &amp; Customer Analytics</h2>
+    <p class="lede">Executive sales, customer-value and product-profitability reporting across
+    22,000 orders (2023–2025). Built to answer: where is growth coming from, which customers
+    are worth protecting, and where is margin leaking?</p>
+    <div class="stats">
+      <div class="stat"><b>$13.7M</b><span>Total sales</span></div>
+      <div class="stat"><b>28.9%</b><span>Profit margin</span></div>
+      <div class="stat"><b>+24.1%</b><span>YoY growth</span></div>
+      <div class="stat"><b>22,000</b><span>Orders</span></div>
+      <div class="stat"><b>4.2%</b><span>Return rate</span></div>
+    </div>
+    <div class="shots">
+      <img src="01-ecommerce-sales/preview/desktop/Executive%20Overview.png" alt="E-commerce executive overview dashboard (real Power BI Desktop render)">
+      <img src="01-ecommerce-sales/preview/desktop/Customer%20Analytics.png" alt="Customer analytics dashboard (real Power BI Desktop render)">
+      <img src="01-ecommerce-sales/preview/desktop/Product%20and%20Profitability.png" alt="Product profitability dashboard (real Power BI Desktop render)">
+    </div>
+    <ul class="skills">
+      <li>Star schema (fact_sales + customer/product/date dimensions), Power Query cleaning</li>
+      <li>DAX time intelligence — YoY, MTD/YTD, rolling 12M, cumulative</li>
+      <li>Customer LTV tiering (Champions / Loyal / Regular / At Risk), discount-vs-margin analysis</li>
+      <li>Key finding: Electronics drives 41% of sales at the lowest margin (24%); Beauty margin is 41.6% — the profit lever.</li>
+    </ul>
+  </section>
+
+  <section class="project">
+    <div class="tag">Project 02 · Finance / Banking</div>
+    <h2>Banking Loan Portfolio &amp; Risk Analytics</h2>
+    <p class="lede">Portfolio disbursement, credit-risk and branch-performance reporting across
+    9,500 loans (2022–2025). Built to answer: how fast are we lending, where is default risk
+    concentrating, and which branches grow safely?</p>
+    <div class="stats">
+      <div class="stat"><b>$1.48B</b><span>Total disbursed</span></div>
+      <div class="stat"><b>9,500</b><span>Loans issued</span></div>
+      <div class="stat"><b>7.7%</b><span>Default rate</span></div>
+      <div class="stat"><b>$58.3M</b><span>NPL outstanding</span></div>
+      <div class="stat"><b>+9.3%</b><span>YoY disbursement</span></div>
+    </div>
+    <div class="shots">
+      <img src="02-banking-loans/preview/desktop/Portfolio%20Overview.png" alt="Banking portfolio overview dashboard (real Power BI Desktop render)">
+      <img src="02-banking-loans/preview/desktop/Risk%20and%20Defaults.png" alt="Risk and defaults dashboard (real Power BI Desktop render)">
+      <img src="02-banking-loans/preview/desktop/Branch%20and%20Customer%20Performance.png" alt="Branch and customer performance dashboard (real Power BI Desktop render)">
+    </div>
+    <ul class="skills">
+      <li>Star schema (fact_loans + borrower/branch/product/date dimensions)</li>
+      <li>Risk KPIs — default rate, NPL amount/ratio, late rate, vintage view by issue year</li>
+      <li>Credit-band risk analysis: Poor band defaults 18.8% vs Excellent 2.7%</li>
+      <li>Branch leaderboard with disbursement + default-rate side by side</li>
+    </ul>
+  </section>
+
+</div>
+<footer>Simulated datasets created for portfolio demonstration · Dashboards built in Microsoft Power BI</footer>
+</body>
+</html>

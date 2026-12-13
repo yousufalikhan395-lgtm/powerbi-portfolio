@@ -1,0 +1,17 @@
+relationship 41c63a9c-3de8-4c84-90ec-a32379d9a3ea
+	fromColumn: fact_sales.CustomerID
+	toColumn: dim_customer.CustomerID
+
+relationship 16433740-6ae1-4796-9ceb-97b41e739934
+	fromColumn: fact_sales.ProductID
+	toColumn: dim_product.ProductID
+
+relationship 141f454f-4c3d-4efb-ad35-f487ed24bed8
+	fromColumn: fact_sales.OrderDate
+	toColumn: dim_date.Date
+
+relationship 628d953f-7e78-4a82-8dc2-e7589e5dc1ce
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_customer.CustomerSince
+	toColumn: LocalDateTable_362424c6-4c4f-4466-bbe2-662438a3579e.Date
+

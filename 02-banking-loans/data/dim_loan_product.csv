@@ -1,0 +1,6 @@
+LoanType,TypicalTenureMonths,BaseInterestRatePct,PrincipalRange
+Home Loan,180-360,7.5,"$80,000 - $600,000"
+Personal Loan,12-60,12.5,"$3,000 - $35,000"
+Auto Loan,12-72,9.5,"$8,000 - $60,000"
+Business Loan,24-84,11.0,"$20,000 - $400,000"
+Education Loan,12-84,8.5,"$5,000 - $80,000"

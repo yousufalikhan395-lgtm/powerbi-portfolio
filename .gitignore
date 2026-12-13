@@ -1,0 +1,10 @@
+# Power BI local cache (regenerated on open/refresh)
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/.pbi/editorSettings.json
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log

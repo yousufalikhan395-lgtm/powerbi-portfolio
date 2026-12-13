@@ -1,0 +1,8 @@
+expression DataFolder = "C:/Users/Admin/Documents/Default Project/power-bi-portfolio/02-banking-loans/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 55354b76-77ab-4e45-9cc7-6366312b704d
+	queryGroup: Parameters
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
