@@ -13,7 +13,7 @@ A freelance-ready Power BI dashboard: star-schema model (4 tables), 20+ DAX meas
 | `dax_measures.dax` | Paste-ready measures with formats |
 | `powerquery_M.txt` | Optional cleaning/query reference |
 | `BUILD_GUIDE.md` | 30-min step-by-step (import → model → DAX → visuals → publish) |
-| `preview/page1..3_*.png` | What the finished dashboard looks like — upload these to Upwork/GitHub/Behance |
+| `preview/desktop/*.png` (real Desktop renders) | What the finished dashboard looks like — upload these to Upwork/GitHub/Behance |
 
 ## Data (simulated, realistic)
 - `fact_sales`: 22,000 order lines, Jan 2023–Dec 2025 — sales, profit, cost, discount, channel, returns

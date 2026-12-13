@@ -22,6 +22,6 @@ ref table dim_borrower
 ref table dim_branch
 ref table dim_loan_product
 ref table fact_loans
-ref table DateTableTemplate_ec5eb897-f840-4c71-8914-0d8c8a2a2991
-ref table LocalDateTable_7cb09845-5099-4909-9b54-7df438b7a352
+ref table DateTableTemplate_2441275d-b209-4390-9fca-173a95da49fd
+ref table LocalDateTable_0ea407cd-8ff4-464b-baa4-9578d6817677
 

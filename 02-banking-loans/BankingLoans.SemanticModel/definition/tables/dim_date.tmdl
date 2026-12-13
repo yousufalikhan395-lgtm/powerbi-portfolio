@@ -1,12 +1,12 @@
 table dim_date
-	lineageTag: ce405ad3-e29c-4875-9d35-c18936ecaeba
+	lineageTag: 28f08816-5c9a-4d46-87c8-c43ce3ccb93f
 	dataCategory: Time
 
 	column Date
 		dataType: dateTime
 		isKey
 		formatString: Long Date
-		lineageTag: 835231d2-57e9-4aec-a3c0-65aee6e7ad57
+		lineageTag: 47f17800-181d-4f94-bfbc-d00f9e47563e
 		summarizeBy: none
 		sourceColumn: Date
 
@@ -14,49 +14,49 @@ table dim_date
 
 	column Year
 		dataType: int64
-		lineageTag: 58d7cd29-6de2-4aec-8c77-a3a56c059cf3
+		lineageTag: bc74a7f0-1c33-4941-ad77-4bc021cc37a6
 		summarizeBy: sum
 		sourceColumn: Year
 
 	column Quarter
 		dataType: string
-		lineageTag: 4949498d-4c39-4bf7-8413-6833871dcc8c
+		lineageTag: 07fdb776-2a40-4308-906c-473d3d457bff
 		summarizeBy: none
 		sourceColumn: Quarter
 
 	column YearQuarter
 		dataType: string
-		lineageTag: 637eccd7-642e-4c91-9840-a6736322d8d7
+		lineageTag: 3bf790cb-ec0e-4196-b495-18a0d7494d34
 		summarizeBy: none
 		sourceColumn: YearQuarter
 
 	column MonthNum
 		dataType: int64
-		lineageTag: 10f41499-46cf-4b39-a5f2-d7b0d57c0b7f
+		lineageTag: dc89b6a4-f704-4dc6-a322-47ec40c6dd6b
 		summarizeBy: sum
 		sourceColumn: MonthNum
 
 	column MonthName
 		dataType: string
-		lineageTag: 781446ea-f9db-45e4-9c09-36c92543b3dc
+		lineageTag: 2dd18ba6-8b3a-49cd-8a24-a03c8a68a5c9
 		summarizeBy: none
 		sourceColumn: MonthName
 
 	column YearMonth
 		dataType: string
-		lineageTag: 2fe7b526-c86b-4b1b-b90e-617083f47233
+		lineageTag: 2bf8a6ea-2c2f-4b92-ae6b-3aef06ca83f8
 		summarizeBy: none
 		sourceColumn: YearMonth
 
 	column DayOfWeek
 		dataType: string
-		lineageTag: cde021a2-f315-4878-bf4f-d8c15466a279
+		lineageTag: 30eca7dc-259a-4239-9739-673810b4311c
 		summarizeBy: none
 		sourceColumn: DayOfWeek
 
 	column IsWeekend
 		dataType: boolean
-		lineageTag: abb87d3d-e4c5-452a-88c2-c61c9fbaeb3d
+		lineageTag: 84bd42be-0ab6-4c1a-8484-43158332d471
 		summarizeBy: none
 		sourceColumn: IsWeekend
 

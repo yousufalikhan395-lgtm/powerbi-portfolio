@@ -1,72 +1,72 @@
 table dim_borrower
-	lineageTag: ea1a885c-d5f4-4aa1-91b8-537a40507f4a
+	lineageTag: 64a71698-4b3a-4935-a47c-5160dccbf9cd
 
 	column CustomerID
 		dataType: string
 		isHidden
-		lineageTag: 5e95ed2f-7cff-4e9e-b6e5-d4e2930f9b49
+		lineageTag: 0bb6c490-79b7-4908-8cae-18c2b58beb34
 		summarizeBy: none
 		sourceColumn: CustomerID
 
 	column CustomerName
 		dataType: string
-		lineageTag: ef78d142-2301-4c16-acbf-0ca3dfab5fb8
+		lineageTag: 399f59f4-8459-49c4-8329-c6cc87a7aa62
 		summarizeBy: none
 		sourceColumn: CustomerName
 
 	column Age
 		dataType: int64
-		lineageTag: 6ee74328-e701-4373-b985-c0f4c5783a6a
+		lineageTag: dabf7b92-d2ec-47f6-ba94-85e5f86f91ef
 		summarizeBy: sum
 		sourceColumn: Age
 
 	column Gender
 		dataType: string
-		lineageTag: 91f6f8b6-6d02-4b55-b4dd-e44cd6f9388f
+		lineageTag: db7729a7-59d0-445f-841c-0a7c4a9b3579
 		summarizeBy: none
 		sourceColumn: Gender
 
 	column Occupation
 		dataType: string
-		lineageTag: beb3d863-4023-4687-929f-f9d4d9fbc4c5
+		lineageTag: c2842c46-1833-4740-ac89-efc449388d81
 		summarizeBy: none
 		sourceColumn: Occupation
 
 	column Education
 		dataType: string
-		lineageTag: 3b4e10c8-3bdf-4ade-8ead-7b0142dc804d
+		lineageTag: 143642e7-af2a-4184-8262-6a8a1d77490a
 		summarizeBy: none
 		sourceColumn: Education
 
 	column Region
 		dataType: string
-		lineageTag: 7ca7f413-8f89-4385-a83f-d2ce8d72ba06
+		lineageTag: 6c7ab2ea-7755-4bee-9452-24188c1239d3
 		summarizeBy: none
 		sourceColumn: Region
 
 	column CreditScore
 		dataType: int64
-		lineageTag: a7746987-522f-4d57-8632-ee8f81385a49
+		lineageTag: 750d55ec-dd99-41d5-8f31-cc5eb70f8687
 		summarizeBy: sum
 		sourceColumn: CreditScore
 
 	column CreditBand
 		dataType: string
-		lineageTag: 070dfb1c-0ad0-47fc-82f1-dcedf3cffcf3
+		lineageTag: 1c086bab-8660-4d54-9ba7-51b3bdd92e3f
 		summarizeBy: none
 		sourceColumn: CreditBand
 
 	column CustomerSince
 		dataType: dateTime
 		formatString: Long Date
-		lineageTag: 7b0fdc88-cee1-49e4-b9c8-8cc647b6fe4f
+		lineageTag: c1bd4d73-5a8a-4010-9816-79b05a831537
 		summarizeBy: none
 		sourceColumn: CustomerSince
 
 		variation Variation
 			isDefault
-			relationship: 880e2567-2765-4711-8f31-555bb88d873b
-			defaultHierarchy: LocalDateTable_7cb09845-5099-4909-9b54-7df438b7a352.'Date Hierarchy'
+			relationship: 14cb6061-3928-4cdd-af67-ec6fce010bbd
+			defaultHierarchy: LocalDateTable_0ea407cd-8ff4-464b-baa4-9578d6817677.'Date Hierarchy'
 
 		annotation UnderlyingDateTimeDataType = Date
 

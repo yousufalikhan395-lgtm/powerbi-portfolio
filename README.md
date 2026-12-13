@@ -29,13 +29,15 @@ power-bi-portfolio/
 │   ├── data/                        workbook + CSVs the model was built from
 │   ├── dax_measures.dax             all measures, paste-ready
 │   ├── BUILD_GUIDE.md               how it was built / rebuild steps
-│   ├── preview/desktop/*.png        REAL Power BI Desktop screenshots (upload these!)
-│   └── preview/page1..3_*.png       design mockups used during the build
+│   └── preview/desktop/*.png        REAL Power BI Desktop screenshots (upload these!)
 ├── 02-banking-loans/                (same structure: BankingLoans.pbix …)
-├── index.html                       portfolio page (screenshots now point to preview/desktop/)
-├── generate_projects.py             regenerates datasets + mockup previews
+├── generate_projects.py             regenerates datasets + preview charts
 └── generate_pbip.py                 regenerates the PBIP projects from data + DAX
 ```
+
+## Two different design styles
+- **E-commerce:** light theme — white cards, navy/teal charts (retail-friendly)
+- **Banking:** dark executive theme — deep-navy background, gold KPI numbers, light-blue charts (finance boardroom feel)
 
 ## Verified numbers (seen live in Power BI Desktop)
 - **E-commerce:** $14M sales ($13.71M exact), $4M profit, 22K orders, 4.2% returns,

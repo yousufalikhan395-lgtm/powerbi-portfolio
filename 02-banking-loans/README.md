@@ -13,7 +13,7 @@ A freelance-ready Power BI dashboard: star-schema model (5 tables), 20+ DAX meas
 | `dax_measures.dax` | Paste-ready measures with formats |
 | `powerquery_M.txt` | Optional cleaning/query reference |
 | `BUILD_GUIDE.md` | 30-min step-by-step (import → model → DAX → visuals → publish) |
-| `preview/page1..3_*.png` | Finished-dashboard look — upload to Upwork/GitHub/Behance |
+| `preview/desktop/*.png` (real Desktop renders) | Finished-dashboard look — upload to Upwork/GitHub/Behance |
 
 ## Data (simulated, realistic — risk correlates with credit score by construction)
 - `fact_loans`: 9,500 loans, Jan 2022–Dec 2025 — principal, rate, EMI, tenure, status, DPD, outstanding

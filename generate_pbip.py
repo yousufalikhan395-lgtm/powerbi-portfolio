@@ -13,6 +13,13 @@ import csv, itertools, json, os, re, shutil, uuid
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE_THEME = os.path.join(ROOT, "assets", "CY24SU10.json")
 VC_SCHEMA = "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json"
+DARK_MODE = False  # set per-project in __main__ (Banking = dark executive theme, E-commerce = light)
+
+def solid(color):
+    return {"solid": {"color": {"expr": {"Literal": {"Value": f"'{color}'"}}}}}
+
+def lit(value):
+    return {"expr": {"Literal": {"Value": value}}}
 
 def guid(): return str(uuid.uuid4())
 def hexname(n=20): return uuid.uuid4().hex[:n]
@@ -174,13 +181,39 @@ def visual(vtype, x, y, w, h, roles, sorts=None, objects=None, vco=None):
         v["query"]["sortDefinition"] = {"sort": [{"field": field(k, e, p), "direction": d} for k, e, p, d in sorts]}
     if objects is not None: v["objects"] = objects
     if vco is not None: v["visualContainerObjects"] = vco
+    if DARK_MODE and vtype != "textbox":
+        if vtype == "tableEx":
+            # light card on the dark page: guaranteed readable table text
+            v["visualContainerObjects"] = {
+                "background": [{"properties": {"show": lit("true"), "color": solid("#F4F6FA"), "transparency": lit("0D")}}],
+                "title": [{"properties": {"show": lit("true"), "fontColor": solid("#1F3864")}}],
+            }
+        else:
+            v["visualContainerObjects"] = {
+                "background": [{"properties": {"show": lit("true"), "color": solid("#1A2742"), "transparency": lit("0D")}}],
+                "title": [{"properties": {"show": lit("true"), "fontColor": solid("#E8EEF7")}}],
+                "border": [{"properties": {"show": lit("false")}}],
+            }
+            objs = {}
+            if vtype in ("barChart", "columnChart", "lineChart"):
+                objs["categoryAxis"] = [{"properties": {"labelColor": solid("#C7D2E4")}}]
+                objs["valueAxis"] = [{"properties": {"labelColor": solid("#C7D2E4"), "gridlineColor": solid("#2A3A5C")}}]
+            if vtype == "donutChart":
+                objs["legend"] = [{"properties": {"show": lit("true")}}]
+            if vtype == "card":
+                objs["labels"] = [{"properties": {"color": solid("#F2C14E")}}]
+                objs["categoryLabels"] = [{"properties": {"color": solid("#A9B4C7")}}]
+            if objs:
+                v["objects"] = {**v.get("objects", {}), **objs}
     return {"$schema": VC_SCHEMA, "name": hexname(), "position": {"x": x, "y": y, "z": 0, "height": h, "width": w, "tabOrder": 0}, "visual": v}
 
 def title_box(title, subtitle):
     vco = {k: [{"properties": {"show": {"expr": {"Literal": {"Value": "false"}}}}}] for k in ("title", "background", "border")}
+    title_color = "#F2C14E" if DARK_MODE else "#1F3864"
+    sub_color = "#A9B4C7" if DARK_MODE else "#605E5C"
     objs = {"general": [{"properties": {"paragraphs": [
-        {"textRuns": [{"value": title, "textStyle": {"fontFamily": "'Segoe UI Semibold', wf_segoe-ui_semibold, helvetica, arial, sans-serif", "fontSize": "24pt", "color": "#1F3864"}}]},
-        {"textRuns": [{"value": subtitle, "textStyle": {"fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif", "fontSize": "11pt", "color": "#605E5C"}}]},
+        {"textRuns": [{"value": title, "textStyle": {"fontFamily": "'Segoe UI Semibold', wf_segoe-ui_semibold, helvetica, arial, sans-serif", "fontSize": "24pt", "color": title_color}}]},
+        {"textRuns": [{"value": subtitle, "textStyle": {"fontFamily": "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif", "fontSize": "11pt", "color": sub_color}}]},
     ]}}]}
     return visual("textbox", 16, 10, 820, 64, {}, objects=objs, vco=vco)
 
@@ -188,7 +221,7 @@ def card(measure, fact, x):
     return visual("card", x, 84, 300, 118, {"Values": [("M", fact, measure)]},
                   sorts=[("M", fact, measure, "Descending")])
 
-def write_report(report_dir, display_name, pages):
+def write_report(report_dir, display_name, pages, dark=False, data_colors=None):
     os.makedirs(os.path.join(report_dir, "definition", "pages"), exist_ok=True)
     os.makedirs(os.path.join(report_dir, "StaticResources", "RegisteredResources"), exist_ok=True)
     os.makedirs(os.path.join(report_dir, "StaticResources", "SharedResources", "BaseThemes"), exist_ok=True)
@@ -215,8 +248,12 @@ def write_report(report_dir, display_name, pages):
                      "allowInlineExploration": True, "useEnhancedTooltips": True}}
     with open(os.path.join(report_dir, "definition", "report.json"), "w", encoding="utf-8") as f:
         json.dump(report_json, f, indent=2)
-    theme = {"name": "theme.json", "dataColors": ["#1F3864", "#0E7C7B", "#E67E22", "#6C3483", "#7F8C8D", "#C0392B"],
-             "tableAccent": "#1F3864", "maximum": "#0E7C7B", "center": "#E67E22", "minimum": "#F1F1F1"}
+    if dark:
+        theme = {"name": "theme.json", "dataColors": data_colors or ["#5DA9E9", "#F2C14E", "#3BB273", "#E4572E", "#9B7EDE", "#7FB3D5"],
+                 "tableAccent": "#5DA9E9", "maximum": "#3BB273", "center": "#F2C14E", "minimum": "#E4572E"}
+    else:
+        theme = {"name": "theme.json", "dataColors": ["#1F3864", "#0E7C7B", "#E67E22", "#6C3483", "#7F8C8D", "#C0392B"],
+                 "tableAccent": "#1F3864", "maximum": "#0E7C7B", "center": "#E67E22", "minimum": "#F1F1F1"}
     with open(os.path.join(report_dir, "StaticResources", "RegisteredResources", "theme.json"), "w", encoding="utf-8") as f:
         json.dump(theme, f, indent=2)
     shutil.copyfile(BASE_THEME, os.path.join(report_dir, "StaticResources", "SharedResources", "BaseThemes", "CY24SU10.json"))
@@ -226,9 +263,12 @@ def write_report(report_dir, display_name, pages):
         page_ids.append(pid)
         pdir = os.path.join(report_dir, "definition", "pages", pid)  # folder must be named by page id (validator + scaffold convention)
         os.makedirs(os.path.join(pdir, "visuals"), exist_ok=True)
+        page = {"$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
+                "name": pid, "displayName": disp, "displayOption": "FitToPage", "height": 720, "width": 1280}
+        if dark:
+            page["objects"] = {"background": [{"properties": {"color": solid("#0E1626"), "transparency": lit("0D")}}]}
         with open(os.path.join(pdir, "page.json"), "w", encoding="utf-8") as f:
-            json.dump({"$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
-                       "name": pid, "displayName": disp, "displayOption": "FitToPage", "height": 720, "width": 1280}, f, indent=2)
+            json.dump(page, f, indent=2)
         for i, vis in enumerate(visuals):
             vdir = os.path.join(pdir, "visuals", f"visual{i+1}")
             os.makedirs(vdir, exist_ok=True)
@@ -239,13 +279,13 @@ def write_report(report_dir, display_name, pages):
         json.dump({"$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
                    "pageOrder": page_ids, "activePageName": page_ids[0]}, f, indent=2)
 
-def build_project(folder, model_name, display_name, tables, relationships, fact, measures, pages, data_dir):
+def build_project(folder, model_name, display_name, tables, relationships, fact, measures, pages, data_dir, dark=False, data_colors=None):
     report_dirname = f"{model_name}.Report"; model_dirname = f"{model_name}.SemanticModel"
     report_dir = os.path.join(folder, report_dirname); model_dir = os.path.join(folder, model_dirname)
     for d in (report_dir, model_dir):
         if os.path.exists(d): shutil.rmtree(d)
     write_semantic_model(model_dir, model_name, tables, relationships, fact, measures, data_dir)
-    write_report(report_dir, display_name, pages)
+    write_report(report_dir, display_name, pages, dark=dark, data_colors=data_colors)
     # fix datasetReference to the real model folder name
     pbir = os.path.join(report_dir, "definition.pbir")
     txt = open(pbir, encoding="utf-8").read().replace("../MODEL_DIR", f"../{model_dirname}")
@@ -317,21 +357,27 @@ def p2_pages():
     return [("page1", "Portfolio Overview", pg1), ("page2", "Risk and Defaults", pg2), ("page3", "Branch and Customer Performance", pg3)]
 
 if __name__ == "__main__":
+    import sys
+    only = sys.argv[1].lower() if len(sys.argv) > 1 else ""  # "banking" | "ecommerce" | "" (both)
     p1dir = os.path.join(ROOT, "01-ecommerce-sales"); p2dir = os.path.join(ROOT, "02-banking-loans")
-    m1 = parse_dax(os.path.join(p1dir, "dax_measures.dax"))
-    m2 = parse_dax(os.path.join(p2dir, "dax_measures.dax"))
-    print("P1 measures:", len(m1), [m[0] for m in m1])
-    print("P2 measures:", len(m2), [m[0] for m in m2])
-    build_project(p1dir, "EcommerceSales", "Ecommerce Sales Dashboard",
-                  ["dim_date", "dim_customer", "dim_product", "fact_sales"],
-                  [("fact_sales", "CustomerID", "dim_customer", "CustomerID"),
-                   ("fact_sales", "ProductID", "dim_product", "ProductID"),
-                   ("fact_sales", "OrderDate", "dim_date", "Date")],
-                  "fact_sales", m1, p1_pages(), os.path.join(p1dir, "data"))
-    build_project(p2dir, "BankingLoans", "Banking Loans Dashboard",
-                  ["dim_date", "dim_borrower", "dim_branch", "dim_loan_product", "fact_loans"],
-                  [("fact_loans", "CustomerID", "dim_borrower", "CustomerID"),
-                   ("fact_loans", "BranchID", "dim_branch", "BranchID"),
-                   ("fact_loans", "IssueDate", "dim_date", "Date"),
-                   ("fact_loans", "LoanType", "dim_loan_product", "LoanType")],
-                  "fact_loans", m2, p2_pages(), os.path.join(p2dir, "data"))
+    if only != "banking":
+        m1 = parse_dax(os.path.join(p1dir, "dax_measures.dax"))
+        print("P1 measures:", len(m1), [m[0] for m in m1])
+        build_project(p1dir, "EcommerceSales", "Ecommerce Sales Dashboard",
+                      ["dim_date", "dim_customer", "dim_product", "fact_sales"],
+                      [("fact_sales", "CustomerID", "dim_customer", "CustomerID"),
+                       ("fact_sales", "ProductID", "dim_product", "ProductID"),
+                       ("fact_sales", "OrderDate", "dim_date", "Date")],
+                      "fact_sales", m1, p1_pages(), os.path.join(p1dir, "data"))
+    if only != "ecommerce":
+        m2 = parse_dax(os.path.join(p2dir, "dax_measures.dax"))
+        print("P2 measures:", len(m2), [m[0] for m in m2])
+        DARK_MODE = True  # Banking gets the dark executive theme; E-commerce stays light
+        build_project(p2dir, "BankingLoans", "Banking Loans Dashboard",
+                      ["dim_date", "dim_borrower", "dim_branch", "dim_loan_product", "fact_loans"],
+                      [("fact_loans", "CustomerID", "dim_borrower", "CustomerID"),
+                       ("fact_loans", "BranchID", "dim_branch", "BranchID"),
+                       ("fact_loans", "IssueDate", "dim_date", "Date"),
+                       ("fact_loans", "LoanType", "dim_loan_product", "LoanType")],
+                      "fact_loans", m2, p2_pages(), os.path.join(p2dir, "data"),
+                      dark=True, data_colors=["#5DA9E9", "#F2C14E", "#3BB273", "#E4572E", "#9B7EDE", "#7FB3D5"])

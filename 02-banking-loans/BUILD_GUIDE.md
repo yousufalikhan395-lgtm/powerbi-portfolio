@@ -1,6 +1,6 @@
 # Project 2 — Build Guide (30 minutes in Power BI Desktop)
 
-Final design you are recreating: see `preview/page1..3_*.png`.
+Final design you are recreating: see `preview/desktop/*.png` (real Desktop renders).
 Data file to import: `data/banking_loans_workbook.xlsx` (5 sheets = 5 tables).
 
 ## 1. Import data (3 min)
@@ -27,19 +27,19 @@ Open `dax_measures.dax`, paste one at a time via **Modeling > New measure**, app
 ## 4. Build the 3 report pages (15 min)
 Canvas **16:9**. Slicers right side of each page: Year (`dim_date`), Region (`dim_branch`), Loan Type, Credit Band (`dim_borrower`).
 
-**Page 1 — Portfolio Overview** (`preview/page1_portfolio_overview.png`)
+**Page 1 — Portfolio Overview** (`preview/desktop/Portfolio Overview.png`)
 - 4 Cards: `Total Disbursed`, `Loans Issued`, `Avg Interest Rate %`, `Default Rate %`
 - Line/Area: Axis `dim_date[YearMonth]`, Values `Total Disbursed`
 - Horizontal bar: `fact_loans[LoanType]` → `Total Disbursed`
 - Column: `fact_loans[LoanStatus]` → loan count (use a `Loan Count by Status` via COUNTROWS visual or just Loans Issued with status on axis of a table visual)
 
-**Page 2 — Risk & Defaults** (`preview/page2_risk_defaults.png`)
+**Page 2 — Risk & Defaults** (`preview/desktop/Risk and Defaults.png`)
 - Bar: `dim_borrower[CreditBand]` → `Default Rate %` (add conditional formatting data bars)
 - Bar: `fact_loans[LoanType]` → `Default Rate %`
 - Scatter: X `Principal`, Y `InterestRatePct`, Legend `IsDefault`, Size `Loans Issued`
 - Column: `dim_date[Year]` → `Default Rate %` (vintage view)
 
-**Page 3 — Branch & Customer** (`preview/page3_branch_customer.png`)
+**Page 3 — Branch & Customer** (`preview/desktop/Branch and Customer Performance.png`)
 - Table: `BranchName`, `Total Disbursed`, `Loans Issued`, `Default Rate %` — sort by Disbursed desc, Top 10 via visual filter
 - Bar: `dim_borrower[Occupation]` → `Loans Issued`
 - Bar: `dim_branch[Region]` → `Total Disbursed`

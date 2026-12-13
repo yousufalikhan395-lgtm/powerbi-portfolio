@@ -1,6 +1,6 @@
 # Project 1 — Build Guide (30 minutes in Power BI Desktop)
 
-Final design you are recreating: see `preview/page1..3_*.png`.
+Final design you are recreating: see `preview/desktop/*.png` (real Desktop renders).
 Data file to import: `data/ecommerce_sales_workbook.xlsx` (4 sheets = 4 tables).
 CSV copies are also in `data/` if you prefer importing files one by one.
 
@@ -30,20 +30,20 @@ Open `dax_measures.dax`. Copy **one measure at a time**: **Modeling > New measur
 ## 4. Build the 3 report pages (15 min)
 Canvas: **View > Page size 16:9**. Add slicers on the right of each page (Year from `dim_date`, Region, Category, Channel) — slicers filter every visual on the page automatically.
 
-**Page 1 — Executive Overview** (match `preview/page1_executive_overview.png`)
+**Page 1 — Executive Overview** (match `preview/desktop/Executive Overview.png`)
 - 4 Card visuals (top row): `Total Sales`, `Total Profit`, `Total Orders`, `Return Rate %`
 - Line chart: Axis `dim_date[YearMonth]`, Values `Total Sales`
 - Clustered **bar** (horizontal): `dim_product[Category]` → `Total Sales`, sorted descending
 - Horizontal bar: `fact_sales[Region]` → `Total Sales`
 - Donut (optional 4th visual): `fact_sales[Channel]` → `Total Sales`
 
-**Page 2 — Customer Analytics** (`preview/page2_customer_analytics.png`)
+**Page 2 — Customer Analytics** (`preview/desktop/Customer Analytics.png`)
 - Bar: `dim_customer[Segment]` → `Total Sales`
 - Bar: `Customer Tier` (calculated column/measure above) → count of customers (table visual also fine)
 - Bar: Top 10 customers — Table visual with `CustomerName`, `Customer LTV`, `Customer Orders`, sorted by LTV desc, visual header filter → Top 10 by LTV
 - Bar: `dim_customer[AcquisitionChannel]` → `Total Sales`
 
-**Page 3 — Product & Profitability** (`preview/page3_product_profitability.png`)
+**Page 3 — Product & Profitability** (`preview/desktop/Product and Profitability.png`)
 - Bar: `dim_product[Category]` → `Profit Margin %`
 - Bar: discount buckets — first add a calculated column on `fact_sales`:
   `Discount Bucket = SWITCH(TRUE(), fact_sales[DiscountPct] <= 0.05, "0-5%", fact_sales[DiscountPct] <= 0.15, "5-15%", fact_sales[DiscountPct] <= 0.25, "15-25%", "25%+")`

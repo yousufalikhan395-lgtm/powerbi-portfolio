@@ -1,15 +1,15 @@
 {
   "name": "theme.json",
   "dataColors": [
-    "#1F3864",
-    "#0E7C7B",
-    "#E67E22",
-    "#6C3483",
-    "#7F8C8D",
-    "#C0392B"
+    "#5DA9E9",
+    "#F2C14E",
+    "#3BB273",
+    "#E4572E",
+    "#9B7EDE",
+    "#7FB3D5"
   ],
-  "tableAccent": "#1F3864",
-  "maximum": "#0E7C7B",
-  "center": "#E67E22",
-  "minimum": "#F1F1F1"
+  "tableAccent": "#5DA9E9",
+  "maximum": "#3BB273",
+  "center": "#F2C14E",
+  "minimum": "#E4572E"
 }

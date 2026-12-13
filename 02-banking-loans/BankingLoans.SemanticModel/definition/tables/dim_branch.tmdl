@@ -1,40 +1,40 @@
 table dim_branch
-	lineageTag: 2eb0d3bc-aa14-40df-a186-62e9ebc3a5a2
+	lineageTag: 5d503b71-f71c-4f6a-8439-1224955ec9e6
 
 	column BranchID
 		dataType: string
 		isHidden
-		lineageTag: 89ab725b-67f6-4e04-9852-4624c867a83b
+		lineageTag: d9f1c2f7-dfb6-4f02-88a5-d900063e1c71
 		summarizeBy: none
 		sourceColumn: BranchID
 
 	column BranchName
 		dataType: string
-		lineageTag: c5adc1e0-ff51-40bc-bda9-8cf2f48ab42d
+		lineageTag: fa916d05-0d40-4e91-a9a8-ff98f9396b54
 		summarizeBy: none
 		sourceColumn: BranchName
 
 	column Region
 		dataType: string
-		lineageTag: d93c6318-d160-4f69-8ca1-734d07d3d0f6
+		lineageTag: 8894a845-24a5-4ecb-8f0d-3733b3ace0a4
 		summarizeBy: none
 		sourceColumn: Region
 
 	column City
 		dataType: string
-		lineageTag: 59267293-0961-4330-b35d-8f55c53862aa
+		lineageTag: c66b1ba3-60b2-4dae-9d38-85581acc9c25
 		summarizeBy: none
 		sourceColumn: City
 
 	column BranchManager
 		dataType: string
-		lineageTag: ea020ef3-98c8-494f-ad5c-52a07edc7c01
+		lineageTag: e39d3f07-fac4-4a2d-8f8c-32e76a3e14d2
 		summarizeBy: none
 		sourceColumn: BranchManager
 
 	column BranchOpened
 		dataType: int64
-		lineageTag: 84998505-e811-474e-af8b-a61d2e06b5b1
+		lineageTag: e71188e6-1cf9-45f0-8922-f73ac459fd33
 		summarizeBy: sum
 		sourceColumn: BranchOpened
 

@@ -1,111 +1,111 @@
 table fact_loans
-	lineageTag: 3372dc1a-1e15-4f5b-a006-a2d2dc34b28c
+	lineageTag: b5767879-c7b7-4fb6-bdee-03d545ac6980
 
 	measure 'Total Disbursed' = SUM ( fact_loans[Principal] )
 		formatString: $#,##0
-		lineageTag: 9caa112b-88af-48c7-a36c-9ec731eda8bc
+		lineageTag: 39c1c8c4-67b8-40f5-bd99-b16d570251c0
 
 	measure 'Loans Issued' = COUNTROWS ( fact_loans )
-		lineageTag: 34fa392d-b7bd-41df-9678-d6b89f3cdeff
+		lineageTag: 3a6d30e1-ac46-4143-8c13-d6213252db56
 
 	measure 'Avg Loan Size' = AVERAGE ( fact_loans[Principal] )
 		formatString: $#,##0
-		lineageTag: 21faca16-614b-4806-b2e5-75f246807c21
+		lineageTag: 092908bd-114c-4a47-b1d1-fd3caee80d2f
 
 	measure 'Total Interest Income (contractual)' = SUM ( fact_loans[InterestIncome] )
-		lineageTag: 76d13c4b-3d38-4bf1-a9e7-73d786d8cec1
+		lineageTag: 743502b7-7762-402b-a31d-728d7d704f1e
 
 	measure 'Avg Interest Rate %' = AVERAGE ( fact_loans[InterestRatePct] ) / 100
 		formatString: 0.00%
-		lineageTag: 138225c7-c4f9-46cf-a379-c1b5e4237bfc
+		lineageTag: ae0c6593-5d01-4c6b-8aa6-413aefe8f6cf
 
 	measure 'Total Outstanding' = SUM ( fact_loans[OutstandingPrincipal] )
-		lineageTag: 507d0ab5-7680-4362-ab7d-172a920879f9
+		lineageTag: 071d32c2-3c74-4c33-a130-d2664f340af3
 
 	measure 'Defaulted Loans' = COUNTROWS ( FILTER ( fact_loans, fact_loans[IsDefault] = "Yes" ) )
-		lineageTag: 6f98d1c3-1285-4b26-bc4d-0521c821edca
+		lineageTag: 225829c6-77fe-4687-9db5-eb812208900d
 
 	measure 'Default Rate %' = DIVIDE ( [Defaulted Loans], [Loans Issued] )
 		formatString: 0.0%
-		lineageTag: 24ef4997-6056-49b5-ad7d-af27c3eb7f66
+		lineageTag: 634a06bc-106b-403b-9518-50ede0c1888f
 
 	measure 'NPL Amount' = CALCULATE ( [Total Outstanding], FILTER ( fact_loans, fact_loans[IsDefault] = "Yes" ) )
 		formatString: $#,##0
-		lineageTag: 9fc6619f-d215-49cd-b6b1-2876f93314a3
+		lineageTag: 20cbd3d6-db56-4c6b-b104-0b0926e61201
 
 	measure 'NPL Ratio %' = DIVIDE ( [NPL Amount], [Total Outstanding] )
 		formatString: 0.0%
-		lineageTag: 79efe82d-8b5b-4608-b017-196032cd281b
+		lineageTag: 1dff6f34-8f34-45aa-bab4-f4809a53a14d
 
 	measure 'Late Loans' = COUNTROWS ( FILTER ( fact_loans, fact_loans[IsLate] = "Yes" ) )
-		lineageTag: 74bdd523-b6d3-4ecc-8c24-13554d1c8a13
+		lineageTag: ba621331-2f20-4bfb-86a8-53cb2cf0c8ee
 
 	measure 'Late Rate %' = DIVIDE ( [Late Loans], [Loans Issued] )
-		lineageTag: 3012bde9-961b-459c-a01b-04390de01b27
+		lineageTag: 63d36625-44d5-4fad-9395-2bf94826ae6f
 
 	measure 'Active Loans' = COUNTROWS ( FILTER ( fact_loans, fact_loans[LoanStatus] = "Active" ) )
-		lineageTag: afbf4537-4c28-4801-ab23-a952644d24a2
+		lineageTag: a39f7829-333f-4c01-80c3-3c5bd94dedee
 
 	measure 'Closed Loans' = COUNTROWS ( FILTER ( fact_loans, fact_loans[LoanStatus] = "Closed" ) )
-		lineageTag: 1923e1f1-9c32-4e64-942f-62a3916178d8
+		lineageTag: c2ab8b8f-b8ae-47a9-bf7b-f0a9ef020b25
 
 	measure 'Disbursed LY' = CALCULATE ( [Total Disbursed], DATEADD ( dim_date[Date], -1, YEAR ) )
-		lineageTag: 0d6edb55-0902-4e93-8366-c9336c43b9db
+		lineageTag: 4b0f3a10-9e37-4a0b-8662-88bdc655dc02
 
 	measure 'Disbursement YoY Growth %' = DIVIDE ( [Total Disbursed] - [Disbursed LY], [Disbursed LY] )
 		formatString: 0.0%
-		lineageTag: 0a9cef74-4e27-4ee8-89da-7da9c79ef30d
+		lineageTag: 22df6219-ca1d-4ad6-b671-72720b934ba7
 
 	measure 'Disbursed MTD' = TOTALMTD ( [Total Disbursed], dim_date[Date] )
-		lineageTag: 72318bea-96ea-4395-96ed-2ed7e065c0e0
+		lineageTag: b25356ea-c080-456f-8a8b-fe63b5c37d65
 
 	measure 'Disbursed YTD' = TOTALYTD ( [Total Disbursed], dim_date[Date] )
-		lineageTag: fd20328b-1937-4a30-b24e-fb0a93d8308e
+		lineageTag: 092f9f9a-4ba6-4c42-b3ed-bbd32c193774
 
 	measure 'Cumulative Disbursed' = CALCULATE ( [Total Disbursed], DATESYTD ( dim_date[Date] ) )
-		lineageTag: a18363b5-56ac-4bb9-87bc-d3449bf0c021
+		lineageTag: bc97e9ea-859b-46b3-a789-28496bc22639
 
 	measure 'Loans Issued LY' = CALCULATE ( [Loans Issued], DATEADD ( dim_date[Date], -1, YEAR ) )
-		lineageTag: 684106b3-3aca-4293-832b-10edbd6a27a6
+		lineageTag: 5b13fadd-c524-4fb9-99f6-83e5794e1304
 
 	measure 'Default Rate LY %' = VAR DefLY = CALCULATE ( [Defaulted Loans], DATEADD ( dim_date[Date], -1, YEAR ) ) VAR LoansLY = CALCULATE ( [Loans Issued], DATEADD ( dim_date[Date], -1, YEAR ) ) RETURN DIVIDE ( DefLY, LoansLY )
 		formatString: 0.0%
-		lineageTag: 16479a8a-14ee-4171-9605-f5da9caceb75
+		lineageTag: f8f69b58-cb95-428d-bc1f-4985dcb6e85b
 
 	measure 'Loan Type % of Disbursed' = DIVIDE ( [Total Disbursed], CALCULATE ( [Total Disbursed], ALL ( fact_loans[LoanType] ) ) )
-		lineageTag: 91436025-ad3d-4d87-bb35-42fbd9d0fa84
+		lineageTag: b496b1c2-2026-4ee7-97f2-4ef2fc03134e
 
 	measure 'Branch % of Disbursed' = DIVIDE ( [Total Disbursed], CALCULATE ( [Total Disbursed], ALL ( dim_branch[BranchID] ) ) )
-		lineageTag: 1fdf64ac-6367-4f83-a095-0e53dd47b942
+		lineageTag: a416eff3-6f86-4b02-a950-d796bd8ff183
 
 	measure 'Avg Credit Score' = AVERAGE ( fact_loans[CreditScoreAtIssue] )
 		formatString: #,##0
-		lineageTag: 26f00946-58e9-4f55-bd21-01f7cfa792cf
+		lineageTag: 70a61d20-bff0-45ef-b5ad-e364aefa39ba
 
 	measure 'Avg EMI' = AVERAGE ( fact_loans[MonthlyEMI] )
 		formatString: $#,##0
-		lineageTag: d7f66c09-f3f5-44a4-a362-dc5a8364ae46
+		lineageTag: c2ae8476-2031-4dc6-8666-64a87ce7271d
 
 	measure 'Avg Tenure (months)' = AVERAGE ( fact_loans[TenureMonths] )
-		lineageTag: b5268c5e-14b4-4ef2-a05f-1776b867cad8
+		lineageTag: 53ea5cc6-fc5e-4348-8ce8-ae0e254d3ac2
 
 	measure 'Risk Band' = SWITCH ( TRUE (), [Default Rate %] >= 0.15, "High Risk", [Default Rate %] >= 0.08, "Watchlist", [Default Rate %] >= 0.04, "Moderate", "Low Risk" )
-		lineageTag: dabe7905-26cb-4fd8-a1dc-7e690b7e3df5
+		lineageTag: 839a2908-ae02-41a6-a162-7b2c248d116d
 
 	measure 'Disbursement Rank by Branch' = RANKX ( ALL ( dim_branch[BranchName] ), [Total Disbursed], , DESC, Dense )
-		lineageTag: 3e0446ef-81d6-4a84-b972-1ea7b49069ba
+		lineageTag: 7a19b19e-a6ac-4dca-b01e-98c9643562ab
 
 	column LoanID
 		dataType: string
 		isHidden
-		lineageTag: 632d8e56-7cb8-472a-b024-c9a7b47ab415
+		lineageTag: ed0720f3-7a3e-4515-9beb-004500dfa580
 		summarizeBy: none
 		sourceColumn: LoanID
 
 	column IssueDate
 		dataType: dateTime
 		formatString: Long Date
-		lineageTag: 18a7d3be-c563-4839-8b87-e03e74393f01
+		lineageTag: 70864615-3311-4dee-a9bd-7561d250267c
 		summarizeBy: none
 		sourceColumn: IssueDate
 
@@ -114,104 +114,104 @@ table fact_loans
 	column CustomerID
 		dataType: string
 		isHidden
-		lineageTag: a6f526e3-d287-44b1-bb30-c5be3ae2c88f
+		lineageTag: 06a40601-9f57-4577-aae7-a0a310a1befd
 		summarizeBy: none
 		sourceColumn: CustomerID
 
 	column BranchID
 		dataType: string
 		isHidden
-		lineageTag: 4e34cf6f-92df-4adb-b8e1-d12bd26305ba
+		lineageTag: cc1996b9-8b96-4840-a153-809d09d5bb4a
 		summarizeBy: none
 		sourceColumn: BranchID
 
 	column LoanType
 		dataType: string
-		lineageTag: 8863150b-bda6-432e-8585-694fb8b58f2d
+		lineageTag: f7c06967-f24f-4549-a041-dde15e498b91
 		summarizeBy: none
 		sourceColumn: LoanType
 
 	column Principal
 		dataType: double
-		lineageTag: abd8855d-771c-4c77-a03c-ce136bf30784
+		lineageTag: aaa4f63e-d5f4-4231-a0fd-5fd32a1569ab
 		summarizeBy: sum
 		sourceColumn: Principal
 
 	column InterestRatePct
 		dataType: double
-		lineageTag: e51a21df-cac5-473f-a488-2af4298fdbe7
+		lineageTag: 0111e635-6551-4678-86b5-c77ac71524f5
 		summarizeBy: sum
 		sourceColumn: InterestRatePct
 
 	column TenureMonths
 		dataType: int64
-		lineageTag: bdc2f09b-a6ec-4b16-8de8-22783cb8c947
+		lineageTag: 745d955b-31f1-4229-8b51-809e8f783e8d
 		summarizeBy: sum
 		sourceColumn: TenureMonths
 
 	column MonthlyEMI
 		dataType: double
-		lineageTag: 312b2827-96cf-48cf-8a9d-73be25afd67d
+		lineageTag: e6b37470-a9c4-402b-8e40-a3e33e6599bf
 		summarizeBy: sum
 		sourceColumn: MonthlyEMI
 
 	column TotalRepayable
 		dataType: double
-		lineageTag: 77b3fe1d-a6f0-48f6-a005-c41e0d59bfc9
+		lineageTag: 83f9f4d8-2544-44d7-9088-c27ae35cc595
 		summarizeBy: sum
 		sourceColumn: TotalRepayable
 
 	column InterestIncome
 		dataType: double
-		lineageTag: 3e0ef161-9996-4826-bfaa-10e06e922b61
+		lineageTag: ea3e13ed-5331-4046-b0b1-9b789e6566e4
 		summarizeBy: sum
 		sourceColumn: InterestIncome
 
 	column CreditScoreAtIssue
 		dataType: int64
-		lineageTag: 39023196-dd35-40e7-becd-f6b77265d914
+		lineageTag: 1d5ee67d-2af4-4225-a8c7-8b67b539bdc3
 		summarizeBy: sum
 		sourceColumn: CreditScoreAtIssue
 
 	column Collateral
 		dataType: string
-		lineageTag: bbf17345-108c-4333-837b-dea772b25b5f
+		lineageTag: aa5f7bf0-9a5f-4c96-839a-0a28cb69ee7a
 		summarizeBy: none
 		sourceColumn: Collateral
 
 	column Purpose
 		dataType: string
-		lineageTag: 73bffdbf-b5b2-4947-a7e0-b0a53ec5a261
+		lineageTag: 965721ed-8b55-4f75-a00d-e42b2694acfa
 		summarizeBy: none
 		sourceColumn: Purpose
 
 	column LoanStatus
 		dataType: string
-		lineageTag: 2a80b6cf-f304-4a6f-998a-26c6e43319dd
+		lineageTag: 4b941cb2-c239-427f-a612-d6023843d60f
 		summarizeBy: none
 		sourceColumn: LoanStatus
 
 	column IsDefault
 		dataType: string
-		lineageTag: c2ef1605-3f37-4b24-b507-b643586f3014
+		lineageTag: b2bc9404-aa2a-46be-920e-859457b66fee
 		summarizeBy: none
 		sourceColumn: IsDefault
 
 	column IsLate
 		dataType: string
-		lineageTag: b55d8be0-5226-4760-ad61-54b46eb70554
+		lineageTag: 67a83e2d-c141-4761-a65d-705e5dd9394f
 		summarizeBy: none
 		sourceColumn: IsLate
 
 	column DaysPastDue
 		dataType: int64
-		lineageTag: 19f411d9-5111-4fc9-add9-c2980bf16cf9
+		lineageTag: f7914ad8-a065-4101-b892-241ff7866122
 		summarizeBy: sum
 		sourceColumn: DaysPastDue
 
 	column OutstandingPrincipal
 		dataType: double
-		lineageTag: cb2d5a9f-317a-4191-80cc-927fabd17aba
+		lineageTag: 1fd19b89-45de-4ad4-a940-4d1050570377
 		summarizeBy: sum
 		sourceColumn: OutstandingPrincipal
 
