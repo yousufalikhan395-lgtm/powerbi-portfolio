@@ -1,71 +1,77 @@
-# Power BI Freelance Portfolio — 2 Projects ✅ BUILT & VERIFIED
+# Power BI Portfolio — E-commerce & Banking Dashboards
 
-Both dashboards are **built, loaded with data, and saved by Power BI Desktop itself**.
-Just double-click a `.pbix` file to open it — no building steps needed.
+![Power BI](https://img.shields.io/badge/Power%20BI-Desktop%202.160-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Measures%20%26%20Time%20Intelligence-2E7D32?style=for-the-badge)
+![PBIP](https://img.shields.io/badge/PBIP-TMDL%20%2B%20PBIR-1F3864?style=for-the-badge)
 
-## Dashboard previews (real Power BI Desktop renders)
+Two production-ready Power BI dashboards built from modelled star schemas, with
+live data, DAX measures, and two contrasting design styles — a light retail theme
+and a dark finance theme.
 
-![E-commerce Sales dashboard](01-ecommerce-sales/preview/desktop/Executive%20Overview.png)
+**Just download a `.pbix` file and open it in Power BI Desktop (free) — the dashboards load instantly with data.**
 
-![Banking Loans dashboard](02-banking-loans/preview/desktop/Portfolio%20Overview.png)
+---
 
-| Project | Open this | Size |
-|---|---|---|
-| 1 · E-commerce Sales & Customer Analytics | `01-ecommerce-sales/EcommerceSales.pbix` | 1.22 MB |
-| 2 · Banking Loan Portfolio & Risk | `02-banking-loans/BankingLoans.pbix` | 1.06 MB |
+## Project 1 — Global E-commerce Sales & Customer Analytics 🌤️ Light theme
 
-Each `.pbix` contains the full semantic model (star schema, 28–29 DAX measures,
-relationships) and a 3-page report with live data. The matching `.pbip` project
-folders (`*.Report/`, `*.SemanticModel/`) are also included — that's the
-GitHub-friendly source version of the same dashboards (open `*.pbip` instead if
-you want to edit TMDL/PBIR text files; if you move the PBIP folder, update the
-single `DataFolder` parameter in `definition/expressions.tmdl`).
+![E-commerce Executive Overview](01-ecommerce-sales/preview/desktop/Executive%20Overview.png)
+
+**Pages:** Executive Overview · Customer Analytics · Product & Profitability
+
+- $13.71M sales · $3.96M profit (28.9% margin) · 22,000 orders · +24.1% YoY · 4.2% return rate
+- Electronics drives 41% of sales but has the lowest margin (24.1%); Beauty earns the best margin (41.6%) — the key profit lever
+- Customer LTV tiering (Champions / Loyal / Regular / At Risk), discount-vs-margin analysis
+- **Open:** [`01-ecommerce-sales/EcommerceSales.pbix`](01-ecommerce-sales/EcommerceSales.pbix) (1.22 MB)
+- **Details:** [Project 1 README →](01-ecommerce-sales/README.md)
+
+## Project 2 — Banking Loan Portfolio & Risk Analytics 🌙 Dark theme
+
+![Banking Portfolio Overview](02-banking-loans/preview/desktop/Portfolio%20Overview.png)
+
+**Pages:** Portfolio Overview · Risk & Defaults · Branch & Customer Performance
+
+- $1.48B disbursed · 9,500 loans · 10.33% avg rate · 7.7% default rate · $58.3M NPL outstanding
+- Credit band is the strongest risk separator: Poor (<620) defaults at 18.8% vs Excellent (740+) at 2.7%
+- Home Loans dominate disbursement ($918M); Personal Loans carry the highest default rate (9.3%)
+- **Open:** [`02-banking-loans/BankingLoans.pbix`](02-banking-loans/BankingLoans.pbix) (1.04 MB)
+- **Details:** [Project 2 README →](02-banking-loans/README.md)
+
+---
+
+## Tech stack & skills demonstrated
+
+- **Semantic modelling:** star schemas (fact + dimensions, date table, single-direction relationships)
+- **DAX (57 measures total):** time intelligence (YoY/MTD/YTD, rolling 12M, cumulative), KPI design with `DIVIDE`, margin/risk ratios, rankings, LTV tiers
+- **Power Query (M):** CSV ingestion with typed columns, header promotion, boolean/date conversions
+- **Report design:** KPI cards, slicer-ready layouts, conclusion-first page structure, light + dark theming (custom theme palettes, page/container backgrounds)
+- **Engineering:** datasets and PBIP projects (TMDL + PBIR text definitions) generated reproducibly with Python (`generate_projects.py`, `generate_pbip.py`), validated with Microsoft's PBIR validator, rendered and saved in Power BI Desktop
+
+## Repository structure
 
 ```
 power-bi-portfolio/
 ├── 01-ecommerce-sales/
-│   ├── EcommerceSales.pbix          ← START HERE (client-ready file)
-│   ├── EcommerceSales.pbip + .Report/ + .SemanticModel/   (source project)
-│   ├── data/                        workbook + CSVs the model was built from
-│   ├── dax_measures.dax             all measures, paste-ready
-│   ├── BUILD_GUIDE.md               how it was built / rebuild steps
-│   └── preview/desktop/*.png        REAL Power BI Desktop screenshots (upload these!)
-├── 02-banking-loans/                (same structure: BankingLoans.pbix …)
-├── generate_projects.py             regenerates datasets + preview charts
-└── generate_pbip.py                 regenerates the PBIP projects from data + DAX
+│   ├── EcommerceSales.pbix            ← client-ready file (open this)
+│   ├── EcommerceSales.pbip            ← source project (TMDL/PBIR text)
+│   ├── data/                          Excel workbook + CSV tables
+│   ├── dax_measures.dax               all measures, paste-ready
+│   ├── BUILD_GUIDE.md                 step-by-step build documentation
+│   └── preview/desktop/               real Power BI Desktop screenshots
+├── 02-banking-loans/                  (same structure, dark theme)
+├── generate_projects.py               regenerates the datasets + preview charts
+└── generate_pbip.py                   regenerates the PBIP projects (banking = dark theme)
 ```
 
-## Two different design styles
-- **E-commerce:** light theme — white cards, navy/teal charts (retail-friendly)
-- **Banking:** dark executive theme — deep-navy background, gold KPI numbers, light-blue charts (finance boardroom feel)
+## How to open
 
-## Verified numbers (seen live in Power BI Desktop)
-- **E-commerce:** $14M sales ($13.71M exact), $4M profit, 22K orders, 4.2% returns,
-  Electronics top category, North America top region, Beauty best margin (41.6%).
-- **Banking:** $1bn disbursed ($1.48B exact), 9,500 loans, 10.33% avg rate, 7.7% defaults,
-  Home Loans dominate disbursement, Poor credit band defaults 18.8% vs Excellent 2.7%.
+1. Download the `.pbix` for the project you want and open it in **Power BI Desktop** (free from Microsoft) — data is embedded, everything works immediately.
+2. Prefer editable source? Open the `.pbip` file instead. If you move the PBIP folder, update the single `DataFolder` parameter in `*.SemanticModel/definition/expressions.tmdl` to your local `data/` path, then refresh once in Desktop.
+3. To publish online: in Desktop click **Publish**, sign in free at [app.powerbi.com](https://app.powerbi.com), and share the report link.
 
-## Publishing so clients can see it (pick any)
-- **Power BI Service (free):** open the `.pbix` in Desktop → **Publish** → sign in free at
-  app.powerbi.com → Share gives you a link + embed code for Upwork/Fiverr/LinkedIn.
-- **Send the file:** attach the `.pbix` directly — clients open it in free Power BI Desktop.
-- **GitHub:** push this folder (PBIP text files + preview/desktop screenshots read beautifully).
-- **Behance/Dribbble:** upload `preview/desktop/*.png` as case-study images with the insights
-  from each project's README.
+## Data note
 
-## One small polish note
-The table visuals on pages 2–3 show their first column wide; drag the column borders
-in Desktop (or widen via Format > Column widths) if you want the measure columns
-more prominent. Everything else — KPIs, charts, measures, relationships — is complete.
+All datasets are **simulated for portfolio demonstration** (seeded generation in `generate_projects.py`), modelled to behave like real-world sales/loan data — seasonality, growth trends, and credit-risk correlations included.
 
-## One-page pitch you can copy into proposals
-> "I build Power BI dashboards that turn raw Excel/CSV data into decision-ready reports —
-> star-schema models, DAX KPIs (YoY/MTD, margins, risk rates), and clean executive pages.
-> Recent work: an e-commerce sales & customer-LTV dashboard ($13.7M sales analysed,
-> +24% YoY) and a banking loan-portfolio risk dashboard ($1.48B disbursed, default/NPL
-> tracking by credit band). I can model your data, write the measures, and publish a
-> shareable report link you can open anywhere. Happy to build your first page free as a sample."
+---
 
-## Regenerating
-`pip install pandas numpy openpyxl matplotlib` → `python generate_projects.py` (data)
-→ `python generate_pbip.py` (PBIP projects) → open `.pbip` in Desktop, Refresh, Save As `.pbix`.
+*Dashboards built end-to-end: data modelling → DAX → report design → Desktop verification. Open a `.pbix` above to explore them live.* 💼
